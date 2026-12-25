@@ -1,0 +1,26 @@
+{
+  "tablolar": {
+    "profiller": "Table 1",
+    "fark": "Table 2",
+    "kime_sorulsun": "Table 3",
+    "akis": "Table S1",
+    "degiskenler": "Table S2",
+    "tasarim": "Table S3",
+    "destek": "Table S4",
+    "yazilim": "Table S5",
+    "dogrusallik": "Table S6",
+    "basamaklar": "Table S7",
+    "blok_paylari": "Table S8",
+    "son_model": "Table S9",
+    "bki": "Table S10",
+    "duyarlilik": "Table S11"
+  },
+  "figurler": {
+    "siklik": "Figure 1",
+    "egriler": "Figure 2",
+    "bloklar": "Figure 3",
+    "engeller": "Figure S1",
+    "artiklar": "Figure S2",
+    "alti_madde": "Figure S3"
+  }
+}

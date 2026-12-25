@@ -1,0 +1,4992 @@
+{
+  "02_profiles_raw.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/02_profiles_raw.csv",
+    "n": 5232,
+    "households": 3651,
+    "events": 2081,
+    "pct": 40.3163693357002,
+    "se": 0.965137202728067,
+    "lo": 38.4247351782135,
+    "hi": 42.2080034931869,
+    "weighted_events": 2056625.25909623
+  },
+  "02_profiles_raw.shared_no": {
+    "role": "descriptive",
+    "source": "Results/02_profiles_raw.csv",
+    "n": 2185,
+    "households": 1636,
+    "events": 540,
+    "pct": 24.9267984863778,
+    "se": 1.33411773154064,
+    "lo": 22.3119757814219,
+    "hi": 27.5416211913338,
+    "weighted_events": 525593.022647217
+  },
+  "02_profiles_raw.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/02_profiles_raw.csv",
+    "n": 1131,
+    "households": 1131,
+    "events": 453,
+    "pct": 41.9586191677381,
+    "se": 1.63788959029349,
+    "lo": 38.7484145601098,
+    "hi": 45.1688237753664,
+    "weighted_events": 631687.921212258
+  },
+  "02_profiles_raw.alone_no": {
+    "role": "descriptive",
+    "source": "Results/02_profiles_raw.csv",
+    "n": 450,
+    "households": 450,
+    "events": 104,
+    "pct": 23.2610083200364,
+    "se": 2.26637051997553,
+    "lo": 18.8190037252611,
+    "hi": 27.7030129148118,
+    "weighted_events": 132153.106990698
+  },
+  "04_reasons_shared_raw.yes": {
+    "role": "descriptive",
+    "source": "Results/04_reasons_shared_raw.csv",
+    "n": 5232,
+    "households": 3651,
+    "events": 2081,
+    "pct": 40.3163693357002,
+    "se": 0.965137202728067,
+    "lo": 38.4247351782135,
+    "hi": 42.2080034931869,
+    "weighted_events": 2056625.25909623
+  },
+  "04_reasons_shared_raw.no_financial": {
+    "role": "descriptive",
+    "source": "Results/04_reasons_shared_raw.csv",
+    "n": 597,
+    "households": 435,
+    "events": 115,
+    "pct": 18.5771560044973,
+    "se": 2.18098459039842,
+    "lo": 14.3025047564796,
+    "hi": 22.8518072525151,
+    "weighted_events": 94551.8940293853
+  },
+  "04_reasons_shared_raw.no_other": {
+    "role": "descriptive",
+    "source": "Results/04_reasons_shared_raw.csv",
+    "n": 1588,
+    "households": 1212,
+    "events": 425,
+    "pct": 26.9471875625378,
+    "se": 1.60423258221158,
+    "lo": 23.8029494785774,
+    "hi": 30.0914256464982,
+    "weighted_events": 431041.128617832
+  },
+  "05_main_standardized.yes": {
+    "role": "primary model",
+    "source": "Results/05_main_standardized.csv",
+    "pct": 39.5731087759455,
+    "se": 0.97691628753695,
+    "lo": 37.6583880364625,
+    "hi": 41.4878295154285
+  },
+  "05_main_standardized.no": {
+    "role": "primary model",
+    "source": "Results/05_main_standardized.csv",
+    "pct": 26.5553602731363,
+    "se": 1.38474570671104,
+    "lo": 23.8413085602362,
+    "hi": 29.2694119860364
+  },
+  "06_main_difference.no_minus_yes": {
+    "role": "primary model",
+    "source": "Results/06_main_difference.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "lo": -16.3463107375067,
+    "hi": -9.68918626811174,
+    "p": 1.78459573573545e-14,
+    "p_holm": null
+  },
+  "07_reason_standardized.yes": {
+    "role": "reasons, primary model",
+    "source": "Results/07_reason_standardized.csv",
+    "pct": 39.5814570689499,
+    "se": 0.97690609372068,
+    "lo": 37.6667563089797,
+    "hi": 41.4961578289202
+  },
+  "07_reason_standardized.no_financial": {
+    "role": "reasons, primary model",
+    "source": "Results/07_reason_standardized.csv",
+    "pct": 22.1288198295754,
+    "se": 2.48743702861756,
+    "lo": 17.2535328396736,
+    "hi": 27.0041068194771
+  },
+  "07_reason_standardized.no_other": {
+    "role": "reasons, primary model",
+    "source": "Results/07_reason_standardized.csv",
+    "pct": 27.8203320322479,
+    "se": 1.60780281052588,
+    "lo": 24.6690964293749,
+    "hi": 30.9715676351209
+  },
+  "08_reason_omnibus.main": {
+    "role": "reasons, primary model",
+    "source": "Results/08_reason_omnibus.csv",
+    "chisq": 66.8021292855981,
+    "df": 2,
+    "p": 3.11962172383901e-15
+  },
+  "08_reason_omnibus.extended": {
+    "role": "reasons, primary model",
+    "source": "Results/08_reason_omnibus.csv",
+    "chisq": 33.8553507159237,
+    "df": 2,
+    "p": 4.45045076249336e-08
+  },
+  "09_reason_posthoc.main.financial_minus_yes": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -17.4526372393745,
+    "se_pp": 2.68301281424742,
+    "lo": -22.7112457253589,
+    "hi": -12.1940287533901,
+    "p": 7.77629729347104e-11,
+    "p_holm": 2.33288918804131e-10
+  },
+  "09_reason_posthoc.main.other_minus_yes": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -11.761125036702,
+    "se_pp": 1.88136195943083,
+    "lo": -15.4485267190701,
+    "hi": -8.07372335433388,
+    "p": 4.06818771670164e-10,
+    "p_holm": 8.13637543340328e-10
+  },
+  "09_reason_posthoc.main.financial_minus_other": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -5.69151220267252,
+    "se_pp": 2.92066853098762,
+    "lo": -11.4159173341878,
+    "hi": 0.032892928842717,
+    "p": 0.0513310393820319,
+    "p_holm": 0.0513310393820319
+  },
+  "09_reason_posthoc.extended.financial_minus_yes": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -11.8591807351843,
+    "se_pp": 3.83980873105385,
+    "lo": -19.3850675555723,
+    "hi": -4.33329391479629,
+    "p": 0.00201181777222844,
+    "p_holm": 0.00402363554445687
+  },
+  "09_reason_posthoc.extended.other_minus_yes": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -10.3634441776784,
+    "se_pp": 1.89678057572908,
+    "lo": -14.0810657926825,
+    "hi": -6.64582256267425,
+    "p": 4.66305599986642e-08,
+    "p_holm": 1.39891679995993e-07
+  },
+  "09_reason_posthoc.extended.financial_minus_other": {
+    "role": "reasons, primary model",
+    "source": "Results/09_reason_posthoc.csv",
+    "diff_pp": -1.49573655750589,
+    "se_pp": 3.91492251844826,
+    "lo": -9.16884369592932,
+    "hi": 6.17737058091754,
+    "p": 0.702416621863039,
+    "p_holm": 0.702416621863039
+  },
+  "10_four_profiles_standardized.shared_yes": {
+    "role": "four profiles",
+    "source": "Results/10_four_profiles_standardized.csv",
+    "pct": 40.1978282371029,
+    "se": 0.976725934134551,
+    "lo": 38.2834805834329,
+    "hi": 42.1121758907728
+  },
+  "10_four_profiles_standardized.shared_no": {
+    "role": "four profiles",
+    "source": "Results/10_four_profiles_standardized.csv",
+    "pct": 26.6619177585385,
+    "se": 1.38267878565567,
+    "lo": 23.9519171364658,
+    "hi": 29.3719183806112
+  },
+  "10_four_profiles_standardized.alone_yes": {
+    "role": "four profiles",
+    "source": "Results/10_four_profiles_standardized.csv",
+    "pct": 39.226659347093,
+    "se": 1.61139766556905,
+    "lo": 36.0683779578057,
+    "hi": 42.3849407363803
+  },
+  "10_four_profiles_standardized.alone_no": {
+    "role": "four profiles",
+    "source": "Results/10_four_profiles_standardized.csv",
+    "pct": 24.3364475196841,
+    "se": 2.27791030464456,
+    "lo": 19.8718253625681,
+    "hi": 28.8010696768001
+  },
+  "11_four_profiles_contrasts.shared_no_minus_shared_yes": {
+    "role": "four profiles",
+    "source": "Results/11_four_profiles_contrasts.csv",
+    "diff_pp": -13.5359104785644,
+    "se_pp": 1.68363280370182,
+    "lo": -16.8357701370101,
+    "hi": -10.2360508201186,
+    "p": 9.00552671662159e-16,
+    "p_holm": 3.60221068664864e-15
+  },
+  "11_four_profiles_contrasts.alone_no_minus_alone_yes": {
+    "role": "four profiles",
+    "source": "Results/11_four_profiles_contrasts.csv",
+    "diff_pp": -14.8902118274089,
+    "se_pp": 2.7744238749526,
+    "lo": -20.3279827001641,
+    "hi": -9.4524409546538,
+    "p": 8.0076427121989e-08,
+    "p_holm": 1.60152854243978e-07
+  },
+  "11_four_profiles_contrasts.shared_no_minus_alone_yes": {
+    "role": "four profiles",
+    "source": "Results/11_four_profiles_contrasts.csv",
+    "diff_pp": -12.5647415885545,
+    "se_pp": 2.15410311947183,
+    "lo": -16.7867061217047,
+    "hi": -8.34277705540434,
+    "p": 5.44610745317735e-09,
+    "p_holm": 1.63383223595321e-08
+  },
+  "11_four_profiles_contrasts.interaction_alone_minus_shared": {
+    "role": "four profiles",
+    "source": "Results/11_four_profiles_contrasts.csv",
+    "diff_pp": -1.35430134884459,
+    "se_pp": 3.18385757872063,
+    "lo": -7.59454753504191,
+    "hi": 4.88594483735274,
+    "p": 0.670570669000544,
+    "p_holm": 0.670570669000544
+  },
+  "12_sensitivity.unadjusted.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/12_sensitivity.csv",
+    "diff_pp": -15.3895708487821,
+    "se_pp": 1.62836271877799,
+    "lo": -18.5811031313547,
+    "hi": -12.1980385662095,
+    "p": 3.35776735386115e-21,
+    "p_holm": null
+  },
+  "12_sensitivity.minimal.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/12_sensitivity.csv",
+    "diff_pp": -13.920500085631,
+    "se_pp": 1.67189051879745,
+    "lo": -17.197345288568,
+    "hi": -10.6436548826941,
+    "p": 8.34765110359263e-17,
+    "p_holm": null
+  },
+  "12_sensitivity.extended.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/12_sensitivity.csv",
+    "diff_pp": -10.524828486738,
+    "se_pp": 1.82404789473673,
+    "lo": -14.0998966664981,
+    "hi": -6.94976030697788,
+    "p": 7.92529316491019e-09,
+    "p_holm": null
+  },
+  "12_sensitivity.extended_no_activity_item.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/12_sensitivity.csv",
+    "diff_pp": -7.61244395888183,
+    "se_pp": 1.94262475734449,
+    "lo": -11.4199185187529,
+    "hi": -3.80496939901076,
+    "p": 8.90505941422221e-05,
+    "p_holm": null
+  },
+  "12_sensitivity.alternative_both_le_3_per_week.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/12_sensitivity.csv",
+    "diff_pp": 10.1279119253237,
+    "se_pp": 1.63403059890869,
+    "lo": 6.92527080182627,
+    "hi": 13.3305530488212,
+    "p": 5.71428598326195e-10,
+    "p_holm": null
+  },
+  "13_food_components.fruit.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/13_food_components.csv",
+    "diff_pp": -12.3732578435183,
+    "se_pp": 1.75124949463148,
+    "lo": -15.80564378094,
+    "hi": -8.94087190609664,
+    "p": 1.60167378818439e-12,
+    "p_holm": 1.60167378818439e-12
+  },
+  "13_food_components.veg.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/13_food_components.csv",
+    "diff_pp": -13.4021011666171,
+    "se_pp": 1.81421739771918,
+    "lo": -16.9579019262727,
+    "hi": -9.84630040696156,
+    "p": 1.49881887070034e-13,
+    "p_holm": 2.99763774140067e-13
+  },
+  "14_additional_sensitivity.all_personal_items.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/14_additional_sensitivity.csv",
+    "diff_pp": -7.47201460813627,
+    "se_pp": 1.96409797424152,
+    "lo": -11.3215758997577,
+    "hi": -3.6224533165148,
+    "p": 0.00014220672303094,
+    "p_holm": null
+  },
+  "14_additional_sensitivity.income_spline.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/14_additional_sensitivity.csv",
+    "diff_pp": -12.8372227088914,
+    "se_pp": 1.70404656574176,
+    "lo": -16.1770926057244,
+    "hi": -9.49735281205835,
+    "p": 4.94451427819386e-14,
+    "p_holm": null
+  },
+  "14_additional_sensitivity.two_people.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/14_additional_sensitivity.csv",
+    "diff_pp": -13.8950941761205,
+    "se_pp": 2.17707511614396,
+    "lo": -18.1620829954011,
+    "hi": -9.62810535684001,
+    "p": 1.74265905397073e-10,
+    "p_holm": null
+  },
+  "14_additional_sensitivity.three_plus.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/14_additional_sensitivity.csv",
+    "diff_pp": -11.7728437459204,
+    "se_pp": 2.56944809330328,
+    "lo": -16.8088694689399,
+    "hi": -6.73681802290085,
+    "p": 4.60865000650977e-06,
+    "p_holm": null
+  },
+  "14_additional_sensitivity.tobacco.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/14_additional_sensitivity.csv",
+    "diff_pp": -13.0478125400975,
+    "se_pp": 1.69923569435157,
+    "lo": -16.3782533022715,
+    "hi": -9.71737177792349,
+    "p": 1.60791275234968e-14,
+    "p_holm": null
+  },
+  "15_reasons_all_personal_items.financial_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/15_reasons_all_personal_items.csv",
+    "diff_pp": -8.9002527324776,
+    "se_pp": 4.244161305886,
+    "lo": -17.2186560365926,
+    "hi": -0.581849428362548,
+    "p": 0.0359884348148159,
+    "p_holm": 0.0719768696296317
+  },
+  "15_reasons_all_personal_items.other_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/15_reasons_all_personal_items.csv",
+    "diff_pp": -7.29167941629656,
+    "se_pp": 2.0475146615483,
+    "lo": -11.3047344107489,
+    "hi": -3.27862442184419,
+    "p": 0.000369115531490334,
+    "p_holm": 0.001107346594471
+  },
+  "15_reasons_all_personal_items.financial_minus_other": {
+    "role": "sensitivity",
+    "source": "Results/15_reasons_all_personal_items.csv",
+    "diff_pp": -1.60857331618103,
+    "se_pp": 4.34849295167097,
+    "lo": -10.1314628884824,
+    "hi": 6.91431625612034,
+    "p": 0.711445731057444,
+    "p_holm": 0.711445731057444
+  },
+  "16_support.0": {
+    "role": "diagnostic",
+    "source": "Results/16_support.csv",
+    "n": 5232,
+    "households": 3651,
+    "kish_weight_n": 3799.92795318429,
+    "p01": 0.0428617552790222,
+    "median": 0.249472813381699,
+    "p99": 0.633373701837265,
+    "pct_outside": 2.66716430736723
+  },
+  "16_support.1": {
+    "role": "diagnostic",
+    "source": "Results/16_support.csv",
+    "n": 2185,
+    "households": 1636,
+    "kish_weight_n": 1472.63445404105,
+    "p01": 0.0953473703690795,
+    "median": 0.349364082539922,
+    "p99": 0.715581368872969,
+    "pct_outside": 0.182783938700884
+  },
+  "17_flow.all": {
+    "role": "sample flow",
+    "source": "Results/17_flow.csv",
+    "people": 8998,
+    "households": 6682
+  },
+  "17_flow.shared": {
+    "role": "sample flow",
+    "source": "Results/17_flow.csv",
+    "people": 7417,
+    "households": 5101
+  },
+  "17_flow.alone": {
+    "role": "sample flow",
+    "source": "Results/17_flow.csv",
+    "people": 1581,
+    "households": 1581
+  },
+  "19_one_older_person.one_older_person.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/19_one_older_person.csv",
+    "diff_pp": -14.9436833363685,
+    "se_pp": 2.25777150400868,
+    "lo": -19.3688341695463,
+    "hi": -10.5185325031906,
+    "p": 3.62185727508238e-11,
+    "p_holm": null
+  },
+  "19_one_older_person.one_older_person_items.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/19_one_older_person.csv",
+    "diff_pp": -9.99419135235861,
+    "se_pp": 2.59732977890134,
+    "lo": -15.0848641749786,
+    "hi": -4.90351852973861,
+    "p": 0.000119148494797548,
+    "p_holm": null
+  },
+  "20_widowed_profiles.widowed_core.shared_no_minus_shared_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -12.335969238542,
+    "se_pp": 3.03871798965729,
+    "lo": -18.2917470574443,
+    "hi": -6.38019141963979,
+    "p": 4.91575668434077e-05,
+    "p_holm": 9.83151336868155e-05
+  },
+  "20_widowed_profiles.widowed_core.alone_no_minus_alone_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -15.2979784858339,
+    "se_pp": 3.07131252571493,
+    "lo": -21.3176404215019,
+    "hi": -9.27831655016586,
+    "p": 6.32809415437815e-07,
+    "p_holm": 1.89842824631344e-06
+  },
+  "20_widowed_profiles.widowed_core.shared_no_minus_alone_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -16.1555759813542,
+    "se_pp": 2.98014697549889,
+    "lo": -21.996556721968,
+    "hi": -10.3145952407404,
+    "p": 5.92443978753448e-08,
+    "p_holm": 2.36977591501379e-07
+  },
+  "20_widowed_profiles.widowed_core.interaction_alone_minus_shared": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -2.96200924729184,
+    "se_pp": 4.21339848111341,
+    "lo": -11.2201185227899,
+    "hi": 5.2961000282062,
+    "p": 0.482057211535961,
+    "p_holm": 0.482057211535961
+  },
+  "20_widowed_profiles.widowed_items.shared_no_minus_shared_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -7.15803293462592,
+    "se_pp": 3.18715018669321,
+    "lo": -13.4047325138647,
+    "hi": -0.911333355387119,
+    "p": 0.0247101660345728,
+    "p_holm": 0.0494203320691455
+  },
+  "20_widowed_profiles.widowed_items.alone_no_minus_alone_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -8.35080567330127,
+    "se_pp": 3.37411663947006,
+    "lo": -14.9639527662999,
+    "hi": -1.73765858030264,
+    "p": 0.0133250882730888,
+    "p_holm": 0.0399752648192664
+  },
+  "20_widowed_profiles.widowed_items.shared_no_minus_alone_yes": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -10.3926260253935,
+    "se_pp": 3.26995755218971,
+    "lo": -16.8016250586601,
+    "hi": -3.98362699212694,
+    "p": 0.0014818515281091,
+    "p_holm": 0.00592740611243641
+  },
+  "20_widowed_profiles.widowed_items.interaction_alone_minus_shared": {
+    "role": "sensitivity",
+    "source": "Results/20_widowed_profiles.csv",
+    "diff_pp": -1.19277273867535,
+    "se_pp": 4.39512148682564,
+    "lo": -9.80705256053172,
+    "hi": 7.42150708318103,
+    "p": 0.786094466194356,
+    "p_holm": 0.786094466194356
+  },
+  "21_reason_full_omnibus.1": {
+    "role": "sensitivity",
+    "source": "Results/21_reason_full_omnibus.csv",
+    "chisq": 14.7790980123282,
+    "df": 2,
+    "p": 0.000617674458076116
+  },
+  "22_reason_alternative_margins.count.yes": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 38.7967651050326,
+    "se": 0.98481457828482,
+    "lo": 36.8665640001444,
+    "hi": 40.7269662099209
+  },
+  "22_reason_alternative_margins.count.no_financial": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 26.9375843698484,
+    "se": 3.58574343633917,
+    "lo": 19.9096563768227,
+    "hi": 33.965512362874
+  },
+  "22_reason_alternative_margins.count.no_other": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 28.4333209273543,
+    "se": 1.62795408839484,
+    "lo": 25.2425895456156,
+    "hi": 31.6240523090929
+  },
+  "22_reason_alternative_margins.items.yes": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 37.8604165558238,
+    "se": 0.984986907782547,
+    "lo": 35.9298776913265,
+    "hi": 39.790955420321
+  },
+  "22_reason_alternative_margins.items.no_financial": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 28.9601638233462,
+    "se": 3.98969515847163,
+    "lo": 21.1405050034479,
+    "hi": 36.7798226432444
+  },
+  "22_reason_alternative_margins.items.no_other": {
+    "role": "sensitivity",
+    "source": "Results/22_reason_alternative_margins.csv",
+    "pct": 30.5687371395272,
+    "se": 1.76387558019918,
+    "lo": 27.1116045291271,
+    "hi": 34.0258697499273
+  },
+  "23_eligibility.roster_65plus": {
+    "role": "sample flow",
+    "source": "Results/23_eligibility.csv",
+    "n": 9018,
+    "households": 6698
+  },
+  "23_eligibility.individual_record_65plus": {
+    "role": "sample flow",
+    "source": "Results/23_eligibility.csv",
+    "n": 8998,
+    "households": 6682
+  },
+  "23_eligibility.sharing_home": {
+    "role": "sample flow",
+    "source": "Results/23_eligibility.csv",
+    "n": 7417,
+    "households": 5101
+  },
+  "24_fully_adjusted.meet.primary_model.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "lo": -16.3463107375067,
+    "hi": -9.68918626811174,
+    "p": 1.78459573573545e-14,
+    "p_holm": null,
+    "pct_yes": 39.5731087759455,
+    "pct_no": 26.5553602731363
+  },
+  "24_fully_adjusted.meet.hardship_and_walking_added.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -7.47201460813627,
+    "se_pp": 1.96409797424152,
+    "lo": -11.3215758997577,
+    "hi": -3.6224533165148,
+    "p": 0.00014220672303094,
+    "p_holm": null,
+    "pct_yes": 37.8143533932978,
+    "pct_no": 30.3423387851615
+  },
+  "24_fully_adjusted.meet.fully_adjusted_model.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -7.34256699455966,
+    "se_pp": 1.96959679858541,
+    "lo": -11.2029057838525,
+    "hi": -3.48222820526686,
+    "p": 0.000193040316962101,
+    "p_holm": null,
+    "pct_yes": 37.7773817109712,
+    "pct_no": 30.4348147164116
+  },
+  "24_fully_adjusted.meet.fully_adjusted_without_paid_leisure.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -7.44232413494489,
+    "se_pp": 1.94916256343447,
+    "lo": -11.2626125592902,
+    "hi": -3.62203571059956,
+    "p": 0.000134420085090389,
+    "p_holm": null,
+    "pct_yes": 37.8062076006787,
+    "pct_no": 30.3638834657338
+  },
+  "24_fully_adjusted.meet.change_primary_to_fully_adjusted.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": 5.67518150824957,
+    "se_pp": 0.907872783817524,
+    "lo": 3.89578354942311,
+    "hi": 7.45457946707604,
+    "p": 4.07635193178245e-10,
+    "p_holm": null,
+    "pct_yes": null,
+    "pct_no": null
+  },
+  "24_fully_adjusted.meet.change_primary_to_fully_adjusted_without_paid_leisure.no_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": 5.57542436786434,
+    "se_pp": 0.86709587250094,
+    "lo": 3.87594768661916,
+    "hi": 7.27490104910952,
+    "p": 1.27605971019902e-10,
+    "p_holm": null,
+    "pct_yes": null,
+    "pct_no": null
+  },
+  "24_fully_adjusted.reason.fully_adjusted_model.financial_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -8.77409678271179,
+    "se_pp": 4.27715069245895,
+    "lo": -17.1571580963819,
+    "hi": -0.391035469041694,
+    "p": 0.0402291499284042,
+    "p_holm": 0.0804582998568083,
+    "pct_yes": null,
+    "pct_no": null
+  },
+  "24_fully_adjusted.reason.fully_adjusted_model.other_minus_yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -7.16220624365738,
+    "se_pp": 2.05204135515522,
+    "lo": -11.1841333945484,
+    "hi": -3.14027909276639,
+    "p": 0.000482508248880889,
+    "p_holm": 0.00144752474664267,
+    "pct_yes": null,
+    "pct_no": null
+  },
+  "24_fully_adjusted.reason.fully_adjusted_model.financial_minus_other": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted.csv",
+    "diff_pp": -1.61189053905441,
+    "se_pp": 4.37923896982882,
+    "lo": -10.1950411996132,
+    "hi": 6.97126012150437,
+    "p": 0.71281694449885,
+    "p_holm": 0.71281694449885,
+    "pct_yes": null,
+    "pct_no": null
+  },
+  "24_fully_adjusted_reason_omnibus.primary_model": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_reason_omnibus.csv",
+    "chisq": 66.8021292855981,
+    "df": 2,
+    "p": 3.11962172383901e-15
+  },
+  "24_fully_adjusted_reason_omnibus.fully_adjusted_model": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_reason_omnibus.csv",
+    "chisq": 14.1857083778429,
+    "df": 2,
+    "p": 0.000831022083443137
+  },
+  "25_living_arrangement_differences.alone_yes_minus_shared_yes": {
+    "role": "four profiles",
+    "source": "Results/25_living_arrangement_differences.csv",
+    "diff_pp": -0.971168890009844,
+    "se_pp": 1.87464079719687,
+    "lo": -4.64539733646516,
+    "hi": 2.70305955644548,
+    "p": 0.604419206694607,
+    "p_holm": null
+  },
+  "25_living_arrangement_differences.alone_no_minus_shared_no": {
+    "role": "four profiles",
+    "source": "Results/25_living_arrangement_differences.csv",
+    "diff_pp": -2.32547023885443,
+    "se_pp": 2.63500382035005,
+    "lo": -7.48998282586598,
+    "hi": 2.83904234815712,
+    "p": 0.377490198820385,
+    "p_holm": null
+  },
+  "25_living_arrangement_differences.average_alone_minus_shared": {
+    "role": "four profiles",
+    "source": "Results/25_living_arrangement_differences.csv",
+    "diff_pp": -1.64831956443214,
+    "se_pp": 1.64150064133187,
+    "lo": -4.86560170204201,
+    "hi": 1.56896257317774,
+    "p": 0.315304352448314,
+    "p_holm": null
+  },
+  "26_who_is_asked.below.alone": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 1581,
+    "asked_pct": 22.337015539603,
+    "asked_lo": 21.2091593780686,
+    "asked_hi": 23.4648717011374,
+    "below_n": 5820,
+    "found_n": 1024,
+    "found_pct": 22.0602712562248,
+    "found_lo": 20.6695082612743,
+    "found_hi": 23.4510342511752,
+    "missed_n": 4796,
+    "missed_pct": 77.9397287437752,
+    "fark_pp": -0.276744283378216,
+    "fark_lo": -1.11907547805903,
+    "fark_hi": 0.565586911302594,
+    "fark_p": 0.519615821206498
+  },
+  "26_who_is_asked.below.no_meeting": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 2635,
+    "asked_pct": 28.832955883388,
+    "asked_lo": 27.5351703590495,
+    "asked_hi": 30.1307414077265,
+    "below_n": 5820,
+    "found_n": 1991,
+    "found_pct": 34.0039893859387,
+    "found_lo": 32.3334607077107,
+    "found_hi": 35.6745180641667,
+    "missed_n": 3829,
+    "missed_pct": 65.9960106140613,
+    "fark_pp": 5.17103350255075,
+    "fark_lo": 4.25897141219487,
+    "fark_hi": 6.08309559290664,
+    "fark_p": 1.09398751701267e-28
+  },
+  "26_who_is_asked.below.alone_or_no_meeting": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 3766,
+    "asked_pct": 45.050104761845,
+    "asked_lo": 43.6375262101812,
+    "asked_hi": 46.4626833135089,
+    "below_n": 5820,
+    "found_n": 2669,
+    "found_pct": 48.721265436344,
+    "found_lo": 46.9665177543851,
+    "found_hi": 50.4760131183028,
+    "missed_n": 3151,
+    "missed_pct": 51.278734563656,
+    "fark_pp": 3.67116067449894,
+    "fark_lo": 2.63543118636073,
+    "fark_hi": 4.70689016263715,
+    "fark_p": 3.72804130944317e-12
+  },
+  "26_who_is_asked.below.everyone": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 8998,
+    "asked_pct": 100,
+    "asked_lo": 100,
+    "asked_hi": 100,
+    "below_n": 5820,
+    "found_n": 5820,
+    "found_pct": 100,
+    "found_lo": 100,
+    "found_hi": 100,
+    "missed_n": 0,
+    "missed_pct": 0,
+    "fark_pp": 0,
+    "fark_lo": 0,
+    "fark_hi": 0,
+    "fark_p": null
+  },
+  "26_who_is_asked.strict.alone": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 1581,
+    "asked_pct": 22.337015539603,
+    "asked_lo": 21.2091593780686,
+    "asked_hi": 23.4648717011374,
+    "below_n": 2548,
+    "found_n": 489,
+    "found_pct": 24.0083422259885,
+    "found_lo": 21.8214209733896,
+    "found_hi": 26.1952634785874,
+    "missed_n": 2059,
+    "missed_pct": 75.9916577740115,
+    "fark_pp": 1.67132668638552,
+    "fark_lo": -0.198476620171024,
+    "fark_hi": 3.54112999294207,
+    "fark_p": 0.0797880889895761
+  },
+  "26_who_is_asked.strict.no_meeting": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 2635,
+    "asked_pct": 28.832955883388,
+    "asked_lo": 27.5351703590495,
+    "asked_hi": 30.1307414077265,
+    "below_n": 2548,
+    "found_n": 1002,
+    "found_pct": 38.7253355111612,
+    "found_lo": 36.1248393222922,
+    "found_hi": 41.3258317000303,
+    "missed_n": 1546,
+    "missed_pct": 61.2746644888388,
+    "fark_pp": 9.89237962777327,
+    "fark_lo": 7.71777259734722,
+    "fark_hi": 12.0669866581993,
+    "fark_p": 4.83611112544829e-19
+  },
+  "26_who_is_asked.strict.alone_or_no_meeting": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 3766,
+    "asked_pct": 45.050104761845,
+    "asked_lo": 43.6375262101812,
+    "asked_hi": 46.4626833135089,
+    "below_n": 2548,
+    "found_n": 1297,
+    "found_pct": 53.2199662495819,
+    "found_lo": 50.5453435098931,
+    "found_hi": 55.8945889892707,
+    "missed_n": 1251,
+    "missed_pct": 46.7800337504181,
+    "fark_pp": 8.16986148773687,
+    "fark_lo": 5.87268358485223,
+    "fark_hi": 10.4670393906215,
+    "fark_p": 3.15664392054184e-12
+  },
+  "26_who_is_asked.strict.everyone": {
+    "role": "application",
+    "source": "Results/26_who_is_asked.csv",
+    "asked_n": 8998,
+    "asked_pct": 100,
+    "asked_lo": 100,
+    "asked_hi": 100,
+    "below_n": 2548,
+    "found_n": 2548,
+    "found_pct": 100,
+    "found_lo": 100,
+    "found_hi": 100,
+    "missed_n": 0,
+    "missed_pct": 0,
+    "fark_pp": 0,
+    "fark_lo": 0,
+    "fark_hi": 0,
+    "fark_p": null
+  },
+  "26_who_is_asked_context.no_meeting_among_living_with_others": {
+    "role": "application",
+    "source": "Results/26_who_is_asked_context.csv",
+    "n": 7417,
+    "hane": 5101,
+    "olay": 2185,
+    "pct": 29.2457074371437,
+    "se": 0.771351300957713,
+    "lo": 27.7338866678384,
+    "hi": 30.7575282064489
+  },
+  "26_who_is_asked_context.no_meeting_among_living_alone": {
+    "role": "application",
+    "source": "Results/26_who_is_asked_context.csv",
+    "n": 1581,
+    "hane": 1581,
+    "olay": 450,
+    "pct": 27.397870813563,
+    "se": 1.26115679168276,
+    "lo": 24.9260489230067,
+    "hi": 29.8696927041193
+  },
+  "26_who_is_asked_context.below_criterion_all": {
+    "role": "application",
+    "source": "Results/26_who_is_asked_context.csv",
+    "n": 8998,
+    "hane": 6682,
+    "olay": 5820,
+    "pct": 63.9565168747444,
+    "se": 0.694642389772634,
+    "lo": 62.5950428086552,
+    "hi": 65.3179909408336
+  },
+  "26_who_is_asked_context.strict_criterion_all": {
+    "role": "application",
+    "source": "Results/26_who_is_asked_context.csv",
+    "n": 8998,
+    "hane": 6682,
+    "olay": 2548,
+    "pct": 26.5383968754596,
+    "se": 0.635264451198994,
+    "lo": 25.293301430451,
+    "hi": 27.7834923204682
+  },
+  "26_who_is_asked_context.living_with_others_among_no_meeting": {
+    "role": "application",
+    "source": "Results/26_who_is_asked_context.csv",
+    "n": 2635,
+    "hane": 2086,
+    "olay": 2185,
+    "pct": 78.7747510664633,
+    "se": 1.05091931897661,
+    "lo": 76.7149870506117,
+    "hi": 80.8345150823148
+  },
+  "27_gp_contact.below.gp_visit_among_living_with_others_below.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 4796,
+    "hane": 3424,
+    "olay": 4408,
+    "pct": 90.4657757546842,
+    "se": 0.588375120346773,
+    "lo": 89.3125817094051,
+    "hi": 91.6189697999633,
+    "missing_gp_item": 107
+  },
+  "27_gp_contact.below.gp_visit_among_living_with_others_below.missing_as_yes": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 4796,
+    "hane": 3424,
+    "olay": 4515,
+    "pct": 93.0082038998536,
+    "se": 0.51159015501105,
+    "lo": 92.0055056211867,
+    "hi": 94.0109021785206,
+    "missing_gp_item": 107
+  },
+  "27_gp_contact.below.living_with_others_below_per_100_gp_visitors.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 8252,
+    "hane": 6210,
+    "olay": 4408,
+    "pct": 49.7606573254766,
+    "se": 0.756014746426492,
+    "lo": 48.2788956506995,
+    "hi": 51.2424190002537,
+    "missing_gp_item": null
+  },
+  "27_gp_contact.below.meeting_monthly_among_living_with_others_below_gp_visitors.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 4408,
+    "hane": 3183,
+    "olay": 2896,
+    "pct": 66.2626757940475,
+    "se": 1.01381298355719,
+    "lo": 64.2756388592163,
+    "hi": 68.2497127288787,
+    "missing_gp_item": null
+  },
+  "27_gp_contact.strict.gp_visit_among_living_with_others_below.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 2059,
+    "hane": 1516,
+    "olay": 1902,
+    "pct": 90.3750558414133,
+    "se": 0.927794534810271,
+    "lo": 88.5566119681321,
+    "hi": 92.1934997146945,
+    "missing_gp_item": 52
+  },
+  "27_gp_contact.strict.gp_visit_among_living_with_others_below.missing_as_yes": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 2059,
+    "hane": 1516,
+    "olay": 1954,
+    "pct": 93.5412972307043,
+    "se": 0.772172009286702,
+    "lo": 92.0278679026324,
+    "hi": 95.0547265587762,
+    "missing_gp_item": 52
+  },
+  "27_gp_contact.strict.living_with_others_below_per_100_gp_visitors.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 8252,
+    "hane": 6210,
+    "olay": 1902,
+    "pct": 20.1116306862073,
+    "se": 0.606377773392754,
+    "lo": 18.9231520893319,
+    "hi": 21.3001092830827,
+    "missing_gp_item": null
+  },
+  "27_gp_contact.strict.meeting_monthly_among_living_with_others_below_gp_visitors.missing_as_no": {
+    "role": "application",
+    "source": "Results/27_gp_contact.csv",
+    "n": 1902,
+    "hane": 1406,
+    "olay": 1157,
+    "pct": 61.9060954888477,
+    "se": 1.58876626780301,
+    "lo": 58.7921708241017,
+    "hi": 65.0200201535937,
+    "missing_gp_item": null
+  },
+  "28_bmi_22_or_less.below_criterion.<20": {
+    "role": "application",
+    "source": "Results/28_bmi_22_or_less.csv",
+    "olay": 577,
+    "pct": 9.63374346413866,
+    "se": 0.460270528663199,
+    "lo": 8.73162980481358,
+    "hi": 10.5358571234637
+  },
+  "28_bmi_22_or_less.strict_criterion.<20": {
+    "role": "application",
+    "source": "Results/28_bmi_22_or_less.csv",
+    "olay": 282,
+    "pct": 10.5670287922187,
+    "se": 0.722867178155153,
+    "lo": 9.15023515742853,
+    "hi": 11.9838224270089
+  },
+  "28_bmi_22_or_less.no_meeting.<20": {
+    "role": "application",
+    "source": "Results/28_bmi_22_or_less.csv",
+    "olay": 318,
+    "pct": 11.5432212878088,
+    "se": 0.742703710620869,
+    "lo": 10.0875487638076,
+    "hi": 12.99889381181
+  },
+  "28_bmi_22_or_less.everyone.<20": {
+    "role": "application",
+    "source": "Results/28_bmi_22_or_less.csv",
+    "olay": 812,
+    "pct": 8.89587293076178,
+    "se": 0.358246347095326,
+    "lo": 8.19372299286191,
+    "hi": 9.59802286866166
+  },
+  "29_barrier_profile.all.yes.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 55.0431352730302,
+    "se": 0.892429046079491,
+    "lo": 53.294006483957,
+    "hi": 56.7922640621035,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.yes.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 15.5509860950283,
+    "se": 0.620660832654798,
+    "lo": 14.3345132164103,
+    "hi": 16.7674589736464,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.yes.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 2.76602077299867,
+    "se": 0.279093283359501,
+    "lo": 2.21900798928701,
+    "hi": 3.31303355671032,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.yes.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 56.3276389762088,
+    "se": 0.920464205102766,
+    "lo": 54.5235622851491,
+    "hi": 58.1317156672685,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.yes.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 24.0389790164812,
+    "se": 0.866348057759677,
+    "lo": 22.340968025196,
+    "hi": 25.7369900077664,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.yes.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 34.4168359531692,
+    "se": 0.962378658450788,
+    "lo": 32.5306084431157,
+    "hi": 36.3030634632227,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 66.6262165111612,
+    "se": 2.57713741773012,
+    "lo": 61.5751199891996,
+    "hi": 71.6773130331228,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 26.7879993901096,
+    "se": 2.32952989201005,
+    "lo": 22.2222047008604,
+    "hi": 31.3537940793587,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": null,
+    "se": null,
+    "lo": null,
+    "hi": null,
+    "suppressed": true,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 71.0297148483058,
+    "se": 2.3448977492865,
+    "lo": 66.4337997122752,
+    "hi": 75.6256299843363,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 61.6807152526021,
+    "se": 2.95544936165117,
+    "lo": 55.888140945634,
+    "hi": 67.4732895595703,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_financial.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 92.4109687809204,
+    "se": 1.55452922686646,
+    "lo": 89.3641474833472,
+    "hi": 95.4577900784935,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 73.0027735018432,
+    "se": 1.47391668764957,
+    "lo": 70.1139498778375,
+    "hi": 75.8915971258489,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 31.6853308664078,
+    "se": 1.49932064902819,
+    "lo": 28.7467163930353,
+    "hi": 34.6239453397802,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": null,
+    "se": null,
+    "lo": null,
+    "hi": null,
+    "suppressed": true,
+    "complementary": true,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 68.754165823143,
+    "se": 1.58453535688269,
+    "lo": 65.6485335914226,
+    "hi": 71.8597980548633,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 37.902289981363,
+    "se": 1.7937061765716,
+    "lo": 34.3866904764356,
+    "hi": 41.4178894862903,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.all.no_other.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 47.4571140561656,
+    "se": 1.84734976965215,
+    "lo": 43.836375040799,
+    "hi": 51.0778530715322,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 58.4206045906578,
+    "se": 1.16063299624118,
+    "lo": 56.1458057187562,
+    "hi": 60.6954034625593,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 16.881013703256,
+    "se": 0.815967190127956,
+    "lo": 15.2817473980388,
+    "hi": 18.4802800084731,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 3.05751299700199,
+    "se": 0.371702933843212,
+    "lo": 2.32898863372142,
+    "hi": 3.78603736028256,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 58.739985100809,
+    "se": 1.17639914897947,
+    "lo": 56.4342851373656,
+    "hi": 61.0456850642523,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 26.8529586705708,
+    "se": 1.14986803010664,
+    "lo": 24.5992587445878,
+    "hi": 29.1066585965539,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.yes.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 38.4515475103824,
+    "se": 1.25242700759942,
+    "lo": 35.9968356822223,
+    "hi": 40.9062593385425,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 65.1565205207573,
+    "se": 2.89179350884574,
+    "lo": 59.4887093926929,
+    "hi": 70.8243316488216,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 28.6145279840575,
+    "se": 2.63923959795534,
+    "lo": 23.441713425493,
+    "hi": 33.7873425426219,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": null,
+    "se": null,
+    "lo": null,
+    "hi": null,
+    "suppressed": true,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 72.9024920966495,
+    "se": 2.60444016672787,
+    "lo": 67.7978831699734,
+    "hi": 78.0071010233256,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 65.8286488903505,
+    "se": 3.15920446485706,
+    "lo": 59.6367219194326,
+    "hi": 72.0205758612685,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_financial.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 91.7626787148017,
+    "se": 1.81291571078579,
+    "lo": 88.2094292146547,
+    "hi": 95.3159282149487,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": true
+  },
+  "29_barrier_profile.below.no_other.walking_any_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 75.2916884907725,
+    "se": 1.68004251658841,
+    "lo": 71.9988656657632,
+    "hi": 78.5845113157819,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_other.walking_major_difficulty": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 33.1766461951074,
+    "se": 1.78322840690463,
+    "lo": 29.6815827413656,
+    "hi": 36.6717096488492,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_other.homebound": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": null,
+    "se": null,
+    "lo": null,
+    "hi": null,
+    "suppressed": true,
+    "complementary": true,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_other.activity_limitation": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 70.6245392971056,
+    "se": 1.80895545504786,
+    "lo": 67.0790517555745,
+    "hi": 74.1700268386366,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_other.difficulty_making_ends_meet": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 39.4034229488614,
+    "se": 2.06316004537465,
+    "lo": 35.359703565585,
+    "hi": 43.4471423321377,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "29_barrier_profile.below.no_other.cannot_afford_protein_meal": {
+    "role": "descriptive",
+    "source": "Results/29_barrier_profile.csv",
+    "pct": 49.7375935794157,
+    "se": 2.129001967554,
+    "lo": 45.5648263999949,
+    "hi": 53.9103607588364,
+    "suppressed": false,
+    "complementary": false,
+    "flag_20_49": false
+  },
+  "30_couple_households.primary_model.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/30_couple_households.csv",
+    "n": 4036,
+    "households": 2422,
+    "diff_pp": -14.5498425387204,
+    "se_pp": 2.3976228690911,
+    "lo": -19.2490970106486,
+    "hi": -9.85058806679227,
+    "p": 1.29154621320425e-09,
+    "p_holm": null
+  },
+  "30_couple_households.fully_adjusted_model.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/30_couple_households.csv",
+    "n": 4036,
+    "households": 2422,
+    "diff_pp": -9.27767637688435,
+    "se_pp": 2.77257066830256,
+    "lo": -14.7118150313495,
+    "hi": -3.84353772241919,
+    "p": 0.000819165795892376,
+    "p_holm": null
+  },
+  "30_couple_households_flow.HB050_21_among_living_with_others": {
+    "role": "sample flow",
+    "source": "Results/30_couple_households_flow.csv",
+    "n": 4036,
+    "households": 2422
+  },
+  "30_couple_households_flow.mutual_spouse_link_and_two_members": {
+    "role": "sample flow",
+    "source": "Results/30_couple_households_flow.csv",
+    "n": 4036,
+    "households": 2422
+  },
+  "31_women_and_men.primary_model.women_no_minus_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": -10.6795706759944,
+    "se_pp": 2.05282539798117,
+    "lo": -14.7030345225866,
+    "hi": -6.65610682940222,
+    "p": 1.96756073884989e-07,
+    "p_holm": null
+  },
+  "31_women_and_men.primary_model.men_no_minus_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": -15.4134504196992,
+    "se_pp": 1.96919006702424,
+    "lo": -19.2729920297807,
+    "hi": -11.5539088096176,
+    "p": 4.98440560799563e-15,
+    "p_holm": null
+  },
+  "31_women_and_men.primary_model.women_minus_men_difference": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": 4.73387974370473,
+    "se_pp": 2.16327793337856,
+    "lo": 0.493932905732523,
+    "hi": 8.97382658167694,
+    "p": 0.0286484756059054,
+    "p_holm": null
+  },
+  "31_women_and_men.fully_adjusted_model.women_no_minus_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": -4.65704531210151,
+    "se_pp": 2.31987036753191,
+    "lo": -9.20390768126576,
+    "hi": -0.110182942937263,
+    "p": 0.0447007815894556,
+    "p_holm": null
+  },
+  "31_women_and_men.fully_adjusted_model.men_no_minus_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": -10.099844416347,
+    "se_pp": 2.23667835262743,
+    "lo": -14.4836534324971,
+    "hi": -5.71603540019685,
+    "p": 6.31511134473207e-06,
+    "p_holm": null
+  },
+  "31_women_and_men.fully_adjusted_model.women_minus_men_difference": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men.csv",
+    "diff_pp": 5.44279910424548,
+    "se_pp": 2.31356086628299,
+    "lo": 0.908303130289533,
+    "hi": 9.97729507820143,
+    "p": 0.0186445005337813,
+    "p_holm": null
+  },
+  "31_women_and_men_standardized.primary_model.women_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 40.0270542982689,
+    "se": 1.21301243293603,
+    "lo": 37.649593616915,
+    "hi": 42.4045149796228,
+    "n": 2558
+  },
+  "31_women_and_men_standardized.primary_model.women_no": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 29.3474836222745,
+    "se": 1.76659297291568,
+    "lo": 25.8850250200182,
+    "hi": 32.8099422245308,
+    "n": 1188
+  },
+  "31_women_and_men_standardized.primary_model.men_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 39.0674176345974,
+    "se": 1.15113532774111,
+    "lo": 36.8112338508931,
+    "hi": 41.3236014183017,
+    "n": 2674
+  },
+  "31_women_and_men_standardized.primary_model.men_no": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 23.6539672148983,
+    "se": 1.60730984325902,
+    "lo": 20.5036978101139,
+    "hi": 26.8042366196827,
+    "n": 997
+  },
+  "31_women_and_men_standardized.fully_adjusted_model.women_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 38.2212118796282,
+    "se": 1.19935116884589,
+    "lo": 35.8705267838743,
+    "hi": 40.5718969753822,
+    "n": 2558
+  },
+  "31_women_and_men_standardized.fully_adjusted_model.women_no": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 33.5641665675267,
+    "se": 2.02209256040576,
+    "lo": 29.6009379757251,
+    "hi": 37.5273951593284,
+    "n": 1188
+  },
+  "31_women_and_men_standardized.fully_adjusted_model.men_yes": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 37.2745173825935,
+    "se": 1.14690101085676,
+    "lo": 35.0266327074817,
+    "hi": 39.5224020577053,
+    "n": 2674
+  },
+  "31_women_and_men_standardized.fully_adjusted_model.men_no": {
+    "role": "subgroup",
+    "source": "Results/31_women_and_men_standardized.csv",
+    "pct": 27.1746729662465,
+    "se": 1.86832274584464,
+    "lo": 23.5128276728941,
+    "hi": 30.836518259599,
+    "n": 997
+  },
+  "32_design_effect.primary_model_difference.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "lo": -16.3463107375067,
+    "hi": -9.68918626811174,
+    "p": 1.78459573573545e-14
+  },
+  "32_design_effect.primary_model_difference.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 2.40172671163483,
+    "lo": -17.7250463583213,
+    "hi": -8.31045064729715,
+    "p": 5.95449624297495e-08
+  },
+  "32_design_effect.primary_model_difference.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 2.94150247255894,
+    "lo": -18.7829874094603,
+    "hi": -7.25250959615818,
+    "p": 9.61995628054992e-06
+  },
+  "32_design_effect.women_primary.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.6795706759944,
+    "se_pp": 2.05282539798117,
+    "lo": -14.7030345225866,
+    "hi": -6.65610682940222,
+    "p": 1.96756073884989e-07
+  },
+  "32_design_effect.women_primary.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.6795706759944,
+    "se_pp": 2.90313351900892,
+    "lo": -16.3696078155629,
+    "hi": -4.98953353642591,
+    "p": 0.000234484897620082
+  },
+  "32_design_effect.women_primary.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.6795706759944,
+    "se_pp": 3.55559788837119,
+    "lo": -17.6484144807086,
+    "hi": -3.71072687128021,
+    "p": 0.00266811558432303
+  },
+  "32_design_effect.men_primary.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -15.4134504196992,
+    "se_pp": 1.96919006702424,
+    "lo": -19.2729920297807,
+    "hi": -11.5539088096176,
+    "p": 4.98440560799563e-15
+  },
+  "32_design_effect.men_primary.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -15.4134504196992,
+    "se_pp": 2.78485529967607,
+    "lo": -20.8716665092198,
+    "hi": -9.95523433017856,
+    "p": 3.1169011291405e-08
+  },
+  "32_design_effect.men_primary.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -15.4134504196992,
+    "se_pp": 3.41073724584595,
+    "lo": -22.0983725822866,
+    "hi": -8.72852825711175,
+    "p": 6.21041138657089e-06
+  },
+  "32_design_effect.women_minus_men_difference.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 4.73387974370473,
+    "se_pp": 2.16327793337856,
+    "lo": 0.493932905732523,
+    "hi": 8.97382658167694,
+    "p": 0.0286484756059054
+  },
+  "32_design_effect.women_minus_men_difference.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 4.73387974370473,
+    "se_pp": 3.0593369925664,
+    "lo": -1.26231057829649,
+    "hi": 10.730070065706,
+    "p": 0.121777717094525
+  },
+  "32_design_effect.women_minus_men_difference.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 4.73387974370473,
+    "se_pp": 3.74690729150426,
+    "lo": -2.60992360105414,
+    "hi": 12.0776830884636,
+    "p": 0.206441910297682
+  },
+  "32_design_effect.reason_financial_minus_yes.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -17.4526372393745,
+    "se_pp": 2.68301281424742,
+    "lo": -22.7112457253589,
+    "hi": -12.1940287533901,
+    "p": 7.77629729347104e-11
+  },
+  "32_design_effect.reason_financial_minus_yes.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -17.4526372393745,
+    "se_pp": 3.7943531099295,
+    "lo": -24.8894326794639,
+    "hi": -10.0158417992852,
+    "p": 4.23232983565636e-06
+  },
+  "32_design_effect.reason_financial_minus_yes.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -17.4526372393745,
+    "se_pp": 4.64711451163488,
+    "lo": -26.5608143142123,
+    "hi": -8.34446016453672,
+    "p": 0.000172936505999956
+  },
+  "32_design_effect.reason_other_minus_yes.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -11.761125036702,
+    "se_pp": 1.88136195943083,
+    "lo": -15.4485267190701,
+    "hi": -8.07372335433388,
+    "p": 4.06818771670164e-10
+  },
+  "32_design_effect.reason_other_minus_yes.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -11.761125036702,
+    "se_pp": 2.6606475987599,
+    "lo": -16.9758985058244,
+    "hi": -6.54635156757963,
+    "p": 9.85186441835123e-06
+  },
+  "32_design_effect.reason_other_minus_yes.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -11.761125036702,
+    "se_pp": 3.25861450116153,
+    "lo": -18.1478920984786,
+    "hi": -5.37435797492546,
+    "p": 0.000307094220278072
+  },
+  "32_design_effect.reason_financial_minus_other.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -5.69151220267252,
+    "se_pp": 2.92066853098762,
+    "lo": -11.4159173341878,
+    "hi": 0.0328929288427178,
+    "p": 0.0513310393820319
+  },
+  "32_design_effect.reason_financial_minus_other.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -5.69151220267252,
+    "se_pp": 4.130449047719,
+    "lo": -13.7870435761795,
+    "hi": 2.40401917083447,
+    "p": 0.16822172088854
+  },
+  "32_design_effect.reason_financial_minus_other.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -5.69151220267252,
+    "se_pp": 5.05874628773811,
+    "lo": -15.6064727335649,
+    "hi": 4.22344832821987,
+    "p": 0.260553633802889
+  },
+  "32_design_effect.fully_adjusted_difference.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.34256699455966,
+    "se_pp": 1.96959679858541,
+    "lo": -11.2029057838525,
+    "hi": -3.48222820526686,
+    "p": 0.000193040316962101
+  },
+  "32_design_effect.fully_adjusted_difference.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.34256699455966,
+    "se_pp": 2.78543050496612,
+    "lo": -12.8019104657325,
+    "hi": -1.88322352338685,
+    "p": 0.00838744503437004
+  },
+  "32_design_effect.fully_adjusted_difference.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.34256699455966,
+    "se_pp": 3.41144172557494,
+    "lo": -14.0288699120437,
+    "hi": -0.65626407707561,
+    "p": 0.0313709429192232
+  },
+  "32_design_effect.women_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -4.65704531210151,
+    "se_pp": 2.31987036753191,
+    "lo": -9.20390768126576,
+    "hi": -0.110182942937263,
+    "p": 0.0447007815894555
+  },
+  "32_design_effect.women_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -4.65704531210151,
+    "se_pp": 3.28079213671109,
+    "lo": -11.0872797408175,
+    "hi": 1.77318911661443,
+    "p": 0.155756771287033
+  },
+  "32_design_effect.women_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -4.65704531210151,
+    "se_pp": 4.01813334353876,
+    "lo": -12.532441950517,
+    "hi": 3.21835132631396,
+    "p": 0.246453266826901
+  },
+  "32_design_effect.men_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.099844416347,
+    "se_pp": 2.23667835262743,
+    "lo": -14.4836534324971,
+    "hi": -5.71603540019685,
+    "p": 6.31511134473207e-06
+  },
+  "32_design_effect.men_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.099844416347,
+    "se_pp": 3.16314086095202,
+    "lo": -16.29948658184,
+    "hi": -3.90020225085401,
+    "p": 0.00140812867006186
+  },
+  "32_design_effect.men_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -10.099844416347,
+    "se_pp": 3.87404054694016,
+    "lo": -17.6928243629976,
+    "hi": -2.50686446969642,
+    "p": 0.00913241640473776
+  },
+  "32_design_effect.women_minus_men_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 5.44279910424548,
+    "se_pp": 2.31356086628299,
+    "lo": 0.908303130289533,
+    "hi": 9.97729507820143,
+    "p": 0.0186445005337813
+  },
+  "32_design_effect.women_minus_men_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 5.44279910424548,
+    "se_pp": 3.27186915447305,
+    "lo": -0.969946600649219,
+    "hi": 11.8555448091402,
+    "p": 0.096209654397828
+  },
+  "32_design_effect.women_minus_men_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": 5.44279910424548,
+    "se_pp": 4.00720496680521,
+    "lo": -2.41117830936274,
+    "hi": 13.2967765178537,
+    "p": 0.174383344170424
+  },
+  "32_design_effect.reason_financial_minus_yes_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.77409678271179,
+    "se_pp": 4.27715069245895,
+    "lo": -17.1571580963819,
+    "hi": -0.391035469041693,
+    "p": 0.0402291499284042
+  },
+  "32_design_effect.reason_financial_minus_yes_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.77409678271179,
+    "se_pp": 6.04880451758892,
+    "lo": -20.6295357867092,
+    "hi": 3.08134222128568,
+    "p": 0.146905050597537
+  },
+  "32_design_effect.reason_financial_minus_yes_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.77409678271179,
+    "se_pp": 7.40824231096731,
+    "lo": -23.2939849009535,
+    "hi": 5.74579133552991,
+    "p": 0.236266799258172
+  },
+  "32_design_effect.reason_other_minus_yes_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.16220624365738,
+    "se_pp": 2.05204135515522,
+    "lo": -11.1841333945484,
+    "hi": -3.14027909276639,
+    "p": 0.000482508248880889
+  },
+  "32_design_effect.reason_other_minus_yes_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.16220624365738,
+    "se_pp": 2.90202471501098,
+    "lo": -12.850070167324,
+    "hi": -1.47434231999076,
+    "p": 0.0135869110180476
+  },
+  "32_design_effect.reason_other_minus_yes_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -7.16220624365738,
+    "se_pp": 3.55423988636133,
+    "lo": -14.1283884133413,
+    "hi": -0.196024073973442,
+    "p": 0.0438924790370208
+  },
+  "32_design_effect.reason_financial_minus_other_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.61189053905441,
+    "se_pp": 4.37923896982882,
+    "lo": -10.1950411996132,
+    "hi": 6.97126012150437,
+    "p": 0.71281694449885
+  },
+  "32_design_effect.reason_financial_minus_other_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.61189053905441,
+    "se_pp": 6.1931791440047,
+    "lo": -13.7502986111082,
+    "hi": 10.5265175329994,
+    "p": 0.794656532732419
+  },
+  "32_design_effect.reason_financial_minus_other_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.61189053905441,
+    "se_pp": 7.58506439422911,
+    "lo": -16.4783435721606,
+    "hi": 13.2545624940518,
+    "p": 0.831710359290066
+  },
+  "32_design_effect.four_profiles_living_with_others.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.5359104785644,
+    "se_pp": 1.68363280370182,
+    "lo": -16.8357701370101,
+    "hi": -10.2360508201186,
+    "p": 9.00552671662159e-16
+  },
+  "32_design_effect.four_profiles_living_with_others.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.5359104785644,
+    "se_pp": 2.38101634505135,
+    "lo": -18.2026167614662,
+    "hi": -8.86920419566252,
+    "p": 1.30866499259599e-08
+  },
+  "32_design_effect.four_profiles_living_with_others.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -13.5359104785644,
+    "se_pp": 2.91613755730119,
+    "lo": -19.2514350648393,
+    "hi": -7.82038589228943,
+    "p": 3.45511433801895e-06
+  },
+  "32_design_effect.four_profiles_living_alone.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.8902118274089,
+    "se_pp": 2.7744238749526,
+    "lo": -20.3279827001641,
+    "hi": -9.4524409546538,
+    "p": 8.00764271219885e-08
+  },
+  "32_design_effect.four_profiles_living_alone.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.8902118274089,
+    "se_pp": 3.92362787172968,
+    "lo": -22.5803811447367,
+    "hi": -7.20004251008124,
+    "p": 0.00014763677477622
+  },
+  "32_design_effect.four_profiles_living_alone.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.8902118274089,
+    "se_pp": 4.80544311315002,
+    "lo": -24.308707258939,
+    "hi": -5.47171639587888,
+    "p": 0.00194428354786714
+  },
+  "32_design_effect.interaction_alone_minus_shared.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.35430134884459,
+    "se_pp": 3.18385757872063,
+    "lo": -7.59454753504191,
+    "hi": 4.88594483735274,
+    "p": 0.670570669000544
+  },
+  "32_design_effect.interaction_alone_minus_shared.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.35430134884459,
+    "se_pp": 4.50265456849107,
+    "lo": -10.1793421379118,
+    "hi": 7.47073944022265,
+    "p": 0.763583461485335
+  },
+  "32_design_effect.interaction_alone_minus_shared.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.35430134884459,
+    "se_pp": 5.51460309040735,
+    "lo": -12.1627247950763,
+    "hi": 9.4541220973871,
+    "p": 0.806003846059584
+  },
+  "32_design_effect.living_arrangement_gets_together.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -0.971168890009844,
+    "se_pp": 1.87464079719687,
+    "lo": -4.64539733646516,
+    "hi": 2.70305955644548,
+    "p": 0.604419206694607
+  },
+  "32_design_effect.living_arrangement_gets_together.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -0.971168890009844,
+    "se_pp": 2.65114243997372,
+    "lo": -6.16731259024398,
+    "hi": 4.2249748102243,
+    "p": 0.714125634397731
+  },
+  "32_design_effect.living_arrangement_gets_together.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -0.971168890009844,
+    "se_pp": 3.2469731066864,
+    "lo": -7.33511923788532,
+    "hi": 5.39278145786563,
+    "p": 0.764863926326288
+  },
+  "32_design_effect.living_arrangement_does_not.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -2.32547023885443,
+    "se_pp": 2.63500382035005,
+    "lo": -7.48998282586598,
+    "hi": 2.83904234815712,
+    "p": 0.377490198820385
+  },
+  "32_design_effect.living_arrangement_does_not.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -2.32547023885443,
+    "se_pp": 3.72645813964396,
+    "lo": -9.62919398245273,
+    "hi": 4.97825350474387,
+    "p": 0.532599324470927
+  },
+  "32_design_effect.living_arrangement_does_not.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -2.32547023885443,
+    "se_pp": 4.56396049498438,
+    "lo": -11.2706684358874,
+    "hi": 6.61972795817856,
+    "p": 0.610381474554658
+  },
+  "32_design_effect.living_arrangement_average.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.64831956443214,
+    "se_pp": 1.64150064133187,
+    "lo": -4.86560170204201,
+    "hi": 1.56896257317774,
+    "p": 0.315304352448314
+  },
+  "32_design_effect.living_arrangement_average.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.64831956443214,
+    "se_pp": 2.32143246961567,
+    "lo": -6.19824359742072,
+    "hi": 2.90160446855645,
+    "p": 0.477676753007248
+  },
+  "32_design_effect.living_arrangement_average.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -1.64831956443214,
+    "se_pp": 2.8431625114437,
+    "lo": -7.22081568905624,
+    "hi": 3.92417656019197,
+    "p": 0.562084145526824
+  },
+  "32_design_effect.shared_no_minus_alone_yes.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -12.5647415885545,
+    "se_pp": 2.15410311947183,
+    "lo": -16.7867061217047,
+    "hi": -8.34277705540434,
+    "p": 5.44610745317735e-09
+  },
+  "32_design_effect.shared_no_minus_alone_yes.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -12.5647415885545,
+    "se_pp": 3.04636184630726,
+    "lo": -18.5355010911937,
+    "hi": -6.59398208591535,
+    "p": 3.71529254542788e-05
+  },
+  "32_design_effect.shared_no_minus_alone_yes.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -12.5647415885545,
+    "se_pp": 3.73101604766783,
+    "lo": -19.8773986677244,
+    "hi": -5.2520845093846,
+    "p": 0.000758128492996943
+  },
+  "32_design_effect.block_model_last_step.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.70024303836478,
+    "se_pp": 1.69512858790906,
+    "lo": -12.0226340198308,
+    "hi": -5.37785205689878,
+    "p": 2.85922707658337e-07
+  },
+  "32_design_effect.block_model_last_step.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.70024303836478,
+    "se_pp": 2.39727383898735,
+    "lo": -13.3988134238601,
+    "hi": -4.00167265286951,
+    "p": 0.000284274816316043
+  },
+  "32_design_effect.block_model_last_step.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -8.70024303836478,
+    "se_pp": 2.93604883962098,
+    "lo": -14.4547930208725,
+    "hi": -2.94569305585705,
+    "p": 0.00304410465412181
+  },
+  "32_design_effect.couple_households.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.5498425387204,
+    "se_pp": 2.3976228690911,
+    "lo": -19.2490970106486,
+    "hi": -9.85058806679227,
+    "p": 1.29154621320425e-09
+  },
+  "32_design_effect.couple_households.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.5498425387204,
+    "se_pp": 3.39075077892452,
+    "lo": -21.1955919459636,
+    "hi": -7.90409313147722,
+    "p": 1.77839380629422e-05
+  },
+  "32_design_effect.couple_households.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.5498425387204,
+    "se_pp": 4.15280462665485,
+    "lo": -22.6891900417952,
+    "hi": -6.41049503564562,
+    "p": 0.000458982631449953
+  },
+  "32_design_effect.couple_households_fully_adjusted.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -9.27767637688435,
+    "se_pp": 2.77257066830256,
+    "lo": -14.7118150313495,
+    "hi": -3.84353772241919,
+    "p": 0.000819165795892378
+  },
+  "32_design_effect.couple_households_fully_adjusted.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -9.27767637688435,
+    "se_pp": 3.92100704175132,
+    "lo": -16.9627089618449,
+    "hi": -1.59264379192383,
+    "p": 0.017974339094905
+  },
+  "32_design_effect.couple_households_fully_adjusted.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -9.27767637688435,
+    "se_pp": 4.80223326507523,
+    "lo": -18.689880621792,
+    "hi": 0.134527868023293,
+    "p": 0.0533656307458311
+  },
+  "32_design_effect.one_older_person_households.1": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.9436833363685,
+    "se_pp": 2.25777150400868,
+    "lo": -19.3688341695463,
+    "hi": -10.5185325031906,
+    "p": 3.62185727508238e-11
+  },
+  "32_design_effect.one_older_person_households.2": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.9436833363685,
+    "se_pp": 3.19297108170858,
+    "lo": -21.2017916601952,
+    "hi": -8.68557501254177,
+    "p": 2.86621433715491e-06
+  },
+  "32_design_effect.one_older_person_households.3": {
+    "role": "uncertainty",
+    "source": "Results/32_design_effect.csv",
+    "diff_pp": -14.9436833363685,
+    "se_pp": 3.91057495682423,
+    "lo": -22.6082694105882,
+    "hi": -7.2790972621487,
+    "p": 0.000132722068140298
+  },
+  "33_six_personal_items.FY020.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 1512,
+    "pct_no": 19.5182635181648,
+    "pct_if_yes": 38.0379551426363,
+    "pct_if_no": 26.1976651911059,
+    "diff_pp": -11.8402899515304,
+    "se_pp": 1.95500216913263,
+    "lo": -15.6720237927281,
+    "hi": -8.00855611033277,
+    "p": 1.39195053974888e-09,
+    "p_holm": null
+  },
+  "33_six_personal_items.FY030.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 1183,
+    "pct_no": 13.9818723512621,
+    "pct_if_yes": 37.5717592198943,
+    "pct_if_no": 24.276532353136,
+    "diff_pp": -13.2952268667583,
+    "se_pp": 2.10128679657442,
+    "lo": -17.4136733092337,
+    "hi": -9.17678042428292,
+    "p": 2.49676598059881e-10,
+    "p_holm": null
+  },
+  "33_six_personal_items.FY050.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 2185,
+    "pct_no": 29.2457074371437,
+    "pct_if_yes": 39.5731087759455,
+    "pct_if_no": 26.5553602731363,
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "lo": -16.3463107375067,
+    "hi": -9.68918626811174,
+    "p": 1.78459573573545e-14,
+    "p_holm": null
+  },
+  "33_six_personal_items.FY060.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 6889,
+    "pct_no": 91.8280079589298,
+    "pct_if_yes": 40.2376168453783,
+    "pct_if_no": 35.4182369570494,
+    "diff_pp": -4.81937988832893,
+    "se_pp": 3.05236783142925,
+    "lo": -10.8019109054989,
+    "hi": 1.16315112884103,
+    "p": 0.114359272655331,
+    "p_holm": null
+  },
+  "33_six_personal_items.FY070.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 1945,
+    "pct_no": 26.3542607069018,
+    "pct_if_yes": 39.2294737575563,
+    "pct_if_no": 25.8442787168329,
+    "diff_pp": -13.3851950407235,
+    "se_pp": 1.71496631709021,
+    "lo": -16.7464672569196,
+    "hi": -10.0239228245273,
+    "p": 5.95337588575801e-15,
+    "p_holm": null
+  },
+  "33_six_personal_items.FY080.no_minus_yes": {
+    "role": "sensitivity",
+    "source": "Results/33_six_personal_items.csv",
+    "n_no": 2965,
+    "pct_no": 36.1145652653938,
+    "pct_if_yes": 38.0068438100825,
+    "pct_if_no": 31.9337211122557,
+    "diff_pp": -6.07312269782683,
+    "se_pp": 1.70991969626484,
+    "lo": -9.42450371896159,
+    "hi": -2.72174167669206,
+    "p": 0.000382750208430366,
+    "p_holm": null
+  },
+  "34_external_check.FY050 = 2, cannot afford.aged 65 and over": {
+    "role": "external check",
+    "source": "Results/34_external_check.csv",
+    "n": 8998,
+    "hane": 6682,
+    "pct": 7.2633068697041,
+    "se": 0.369269932608861,
+    "lo": 6.5395511012172,
+    "hi": 7.987062638191,
+    "eurostat_pct": 7.3,
+    "eurostat_table": "ilc_mdes10a",
+    "difference_pp": -0.0366931302959035
+  },
+  "35_meeting_difference_by_step.main.unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6905960631463,
+    "pct_no": 24.5732303773202,
+    "diff_pp": -16.1173656858261,
+    "se_pp": 1.41240571824639,
+    "lo": -18.8856300251475,
+    "hi": -13.3491013465048,
+    "p": 3.67258748890584e-30,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.person.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6097864048365,
+    "pct_no": 24.8911021344855,
+    "diff_pp": -15.718684270351,
+    "se_pp": 1.42007846102409,
+    "lo": -18.5019869091792,
+    "hi": -12.9353816315227,
+    "p": 1.77597764880328e-28,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.plus_health.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.2169567886447,
+    "pct_no": 25.6685922727092,
+    "diff_pp": -14.5483645159355,
+    "se_pp": 1.45072653056013,
+    "lo": -17.3917362672501,
+    "hi": -11.7049927646209,
+    "p": 1.14435571607024e-23,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.plus_hardship.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3717822822482,
+    "pct_no": 29.608490864927,
+    "diff_pp": -8.76329141732123,
+    "se_pp": 1.69440717517159,
+    "lo": -12.0842684558038,
+    "hi": -5.44231437883866,
+    "p": 2.31735148862076e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.plus_meal.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3488471199082,
+    "pct_no": 29.6667892553848,
+    "diff_pp": -8.68205786452346,
+    "se_pp": 1.69571309689403,
+    "lo": -12.0055944625486,
+    "hi": -5.35852126649829,
+    "p": 3.05529151618884e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.plus_living.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3540140961601,
+    "pct_no": 29.6537710577954,
+    "diff_pp": -8.70024303836478,
+    "se_pp": 1.69512858790906,
+    "lo": -12.0226340198308,
+    "hi": -5.37785205689878,
+    "p": 2.85922707658337e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.main.change_last_minus_unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": null,
+    "pct_no": null,
+    "diff_pp": 7.41712264746133,
+    "se_pp": 0.934336499731606,
+    "lo": 5.58585675854616,
+    "hi": 9.24838853637649,
+    "p": 2.04831071855053e-15,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6905960631463,
+    "pct_no": 24.5732303773202,
+    "diff_pp": -16.1173656858261,
+    "se_pp": 1.41240571824639,
+    "lo": -18.8856300251475,
+    "hi": -13.3491013465048,
+    "p": 3.67258748890584e-30,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.person.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6097864048365,
+    "pct_no": 24.8911021344855,
+    "diff_pp": -15.718684270351,
+    "se_pp": 1.42007846102409,
+    "lo": -18.5019869091792,
+    "hi": -12.9353816315227,
+    "p": 1.77597764880328e-28,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.plus_health.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.2395417021985,
+    "pct_no": 25.6243352395696,
+    "diff_pp": -14.615206462629,
+    "se_pp": 1.44758478092053,
+    "lo": -17.4524204978015,
+    "hi": -11.7779924274564,
+    "p": 5.73835580036946e-24,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.plus_hardship.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3791261581337,
+    "pct_no": 29.5907492670944,
+    "diff_pp": -8.78837689103928,
+    "se_pp": 1.69197223407729,
+    "lo": -12.1045815326725,
+    "hi": -5.47217224940603,
+    "p": 2.05644664170707e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.plus_meal.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3565558398783,
+    "pct_no": 29.6481172111052,
+    "diff_pp": -8.70843862877308,
+    "se_pp": 1.69330914269952,
+    "lo": -12.0272635631565,
+    "hi": -5.38961369438963,
+    "p": 2.70598521832787e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.plus_living.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.3618591291012,
+    "pct_no": 29.6347753131005,
+    "diff_pp": -8.72708381600073,
+    "se_pp": 1.6927918038167,
+    "lo": -12.044894784806,
+    "hi": -5.40927284719541,
+    "p": 2.53038259152443e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.without_homebound.change_last_minus_unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": null,
+    "pct_no": null,
+    "diff_pp": 7.39028186982538,
+    "se_pp": 0.930066882996431,
+    "lo": 5.56738427593895,
+    "hi": 9.21317946371182,
+    "p": 1.92679863552478e-15,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6905960631463,
+    "pct_no": 24.5732303773202,
+    "diff_pp": -16.1173656858261,
+    "se_pp": 1.41240571824639,
+    "lo": -18.8856300251475,
+    "hi": -13.3491013465048,
+    "p": 3.67258748890584e-30,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.person.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6097864048365,
+    "pct_no": 24.8911021344855,
+    "diff_pp": -15.718684270351,
+    "se_pp": 1.42007846102409,
+    "lo": -18.5019869091792,
+    "hi": -12.9353816315227,
+    "p": 1.77597764880328e-28,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.plus_health.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.2169567886447,
+    "pct_no": 25.6685922727092,
+    "diff_pp": -14.5483645159355,
+    "se_pp": 1.45072653056013,
+    "lo": -17.3917362672501,
+    "hi": -11.7049927646209,
+    "p": 1.14435571607024e-23,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.plus_hardship.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.2239460214653,
+    "pct_no": 29.9585362659341,
+    "diff_pp": -8.2654097555312,
+    "se_pp": 1.71144439088423,
+    "lo": -11.6197791232074,
+    "hi": -4.91104038785502,
+    "p": 1.36880704457554e-06,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.plus_meal.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.208808443208,
+    "pct_no": 29.9984438749316,
+    "diff_pp": -8.21036456827647,
+    "se_pp": 1.71287387325094,
+    "lo": -11.5675356699079,
+    "hi": -4.853193466645,
+    "p": 1.64037927227124e-06,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.plus_living.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.2136639499927,
+    "pct_no": 29.9859690312448,
+    "diff_pp": -8.22769491874785,
+    "se_pp": 1.71209476839831,
+    "lo": -11.583339002928,
+    "hi": -4.87205083456771,
+    "p": 1.54264538712204e-06,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.paid_leisure_added.change_last_minus_unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": null,
+    "pct_no": null,
+    "diff_pp": 7.88967076707826,
+    "se_pp": 0.957316807325415,
+    "lo": 6.01336430292558,
+    "hi": 9.76597723123094,
+    "p": 1.70147671071867e-16,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6905960631463,
+    "pct_no": 24.5732303773202,
+    "diff_pp": -16.1173656858261,
+    "se_pp": 1.41240571824639,
+    "lo": -18.8856300251475,
+    "hi": -13.3491013465048,
+    "p": 3.67258748890584e-30,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.person.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.6097864048365,
+    "pct_no": 24.8911021344855,
+    "diff_pp": -15.718684270351,
+    "se_pp": 1.42007846102409,
+    "lo": -18.5019869091792,
+    "hi": -12.9353816315227,
+    "p": 1.77597764880328e-28,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.plus_health.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 40.2169567886447,
+    "pct_no": 25.6685922727092,
+    "diff_pp": -14.5483645159355,
+    "se_pp": 1.45072653056013,
+    "lo": -17.3917362672501,
+    "hi": -11.7049927646209,
+    "p": 1.14435571607024e-23,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.plus_hardship.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.2883287862038,
+    "pct_no": 29.801597161032,
+    "diff_pp": -8.48673162517177,
+    "se_pp": 1.69159856834509,
+    "lo": -11.8022038954277,
+    "hi": -5.17125935491588,
+    "p": 5.24875368896575e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.plus_meal.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.2799232397253,
+    "pct_no": 29.8242703270638,
+    "diff_pp": -8.4556529126615,
+    "se_pp": 1.69259513652527,
+    "lo": -11.7730784206587,
+    "hi": -5.13822740466432,
+    "p": 5.86307406271135e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.plus_living.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": 38.282847984907,
+    "pct_no": 29.8167839809089,
+    "diff_pp": -8.4660640039981,
+    "se_pp": 1.69216186096391,
+    "lo": -11.7826403074996,
+    "hi": -5.14948770049655,
+    "p": 5.64140999916772e-07,
+    "p_holm": null
+  },
+  "35_meeting_difference_by_step.wide_hardship.change_last_minus_unadjusted.no_minus_yes": {
+    "role": "block model",
+    "source": "Results/35_meeting_difference_by_step.csv",
+    "pct_yes": null,
+    "pct_no": null,
+    "diff_pp": 7.65130168182801,
+    "se_pp": 0.935058099104729,
+    "lo": 5.81862148413026,
+    "hi": 9.48398187952576,
+    "p": 2.7754917511073e-16,
+    "p_holm": null
+  },
+  "36_block_shares.person": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": 2.84903642726008,
+    "r2_last": 2.05777713716793,
+    "r2_full": 5.95359161545197,
+    "auc_first": 61.3682303355518,
+    "auc_last": 3.29536221687582,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": 1.6931852057638,
+    "r2_first_hi": 3.52800516500245,
+    "r2_first_split_sd": 0.035668240976897,
+    "r2_first_point_pctile": 72.4,
+    "r2_last_lo": 0.954672386339395,
+    "r2_last_hi": 2.58603227030792,
+    "r2_last_split_sd": 0.0480622089914695,
+    "r2_last_point_pctile": 76.9,
+    "auc_first_lo": 58.8850729233473,
+    "auc_first_hi": 62.6442545295283,
+    "auc_first_split_sd": 0.0594743339459483,
+    "auc_first_point_pctile": 69,
+    "auc_last_lo": 1.80595010048329,
+    "auc_last_hi": 4.2477516433869,
+    "auc_last_split_sd": 0.0796350429289767,
+    "auc_last_point_pctile": 65,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "36_block_shares.health": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": 1.08502805205962,
+    "r2_last": 0.243423234934012,
+    "r2_full": 5.95359161545197,
+    "auc_first": 56.4417849481831,
+    "auc_last": 0.279132736468289,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": 0.529081675074232,
+    "r2_first_hi": 1.60327411565217,
+    "r2_first_split_sd": 0.0339716375264184,
+    "r2_first_point_pctile": 57,
+    "r2_last_lo": -0.0937834433899232,
+    "r2_last_hi": 0.56626827059353,
+    "r2_last_split_sd": 0.0327796028229011,
+    "r2_last_point_pctile": 62.7,
+    "auc_first_lo": 54.5746961488318,
+    "auc_first_hi": 58.0166040259748,
+    "auc_first_split_sd": 0.153895432899341,
+    "auc_first_point_pctile": 55.8,
+    "auc_last_lo": -0.0796674180719027,
+    "auc_last_hi": 0.800479653773539,
+    "auc_last_split_sd": 0.0423049768761815,
+    "auc_last_point_pctile": 50.8,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "36_block_shares.hardship": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": 3.32351658287707,
+    "r2_last": 0.605802130574552,
+    "r2_full": 5.95359161545197,
+    "auc_first": 62.0479796849998,
+    "auc_last": 0.844471841757547,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": 2.15701080546089,
+    "r2_first_hi": 4.08117256723618,
+    "r2_first_split_sd": 0.0630391668258413,
+    "r2_first_point_pctile": 67.7,
+    "r2_last_lo": -0.190554542991643,
+    "r2_last_hi": 1.03531234821773,
+    "r2_last_split_sd": 0.0682075146200888,
+    "r2_last_point_pctile": 78.7,
+    "auc_first_lo": 59.8808501025191,
+    "auc_first_hi": 63.2666604482059,
+    "auc_first_split_sd": 0.101081387615325,
+    "auc_first_point_pctile": 67.9,
+    "auc_last_lo": -0.100805318348354,
+    "auc_last_hi": 1.59932127252647,
+    "auc_last_split_sd": 0.0748647976839083,
+    "auc_last_point_pctile": 69.5,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "36_block_shares.meal": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": 1.27870825485013,
+    "r2_last": -0.000798235709768003,
+    "r2_full": 5.95359161545197,
+    "auc_first": 54.9395935686122,
+    "auc_last": 0.0300735717951667,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": 0.727962057974012,
+    "r2_first_hi": 1.81486859502677,
+    "r2_first_split_sd": 0.0145346331176933,
+    "r2_first_point_pctile": 58.3,
+    "r2_last_lo": -0.0864521594845683,
+    "r2_last_hi": 0.14421723589946,
+    "r2_last_split_sd": 0.013882942653717,
+    "r2_last_point_pctile": 62.9,
+    "auc_first_lo": 52.7599379023897,
+    "auc_first_hi": 55.8928800412728,
+    "auc_first_split_sd": 0.368398329847374,
+    "auc_first_point_pctile": 77.5,
+    "auc_last_lo": -0.0967068215781211,
+    "auc_last_hi": 0.256005323322467,
+    "auc_last_split_sd": 0.0182287785458115,
+    "auc_last_point_pctile": 62,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "36_block_shares.living": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": -0.0278598834031407,
+    "r2_last": -0.0288483275649853,
+    "r2_full": 5.95359161545197,
+    "auc_first": 47.9354112802015,
+    "auc_last": -0.0284338070616691,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": -0.116380358302322,
+    "r2_first_hi": 0.0400585188728125,
+    "r2_first_split_sd": 0.0126709455915738,
+    "r2_first_point_pctile": 77.5,
+    "r2_last_lo": -0.101039655899445,
+    "r2_last_hi": 0.0392033537162495,
+    "r2_last_split_sd": 0.00921585228020969,
+    "r2_last_point_pctile": 71.5,
+    "auc_first_lo": 44.626799457225,
+    "auc_first_hi": 49.2791975152643,
+    "auc_first_split_sd": 0.553235990660186,
+    "auc_first_point_pctile": 68.6,
+    "auc_last_lo": -0.113766297837423,
+    "auc_last_hi": 0.071852453331737,
+    "auc_last_split_sd": 0.0127330451209611,
+    "auc_last_point_pctile": 66.5,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "36_block_shares.meeting": {
+    "role": "block model",
+    "source": "Results/36_block_shares.csv",
+    "r2_first": 1.79882195014278,
+    "r2_last": 0.358918049496165,
+    "r2_full": 5.95359161545197,
+    "auc_first": 55.2776822115414,
+    "auc_last": 0.441682590650389,
+    "auc_full": 66.4377429036396,
+    "r2_first_lo": 1.15874693380411,
+    "r2_first_hi": 2.43042056869851,
+    "r2_first_split_sd": 0.0212094720583781,
+    "r2_first_point_pctile": 55.6,
+    "r2_last_lo": 0.0235968081652288,
+    "r2_last_hi": 0.690974847989181,
+    "r2_last_split_sd": 0.0298362859130869,
+    "r2_last_point_pctile": 63.9,
+    "auc_first_lo": 53.2446428639985,
+    "auc_first_hi": 56.165201252364,
+    "auc_first_split_sd": 0.460564487636876,
+    "auc_first_point_pctile": 77.3,
+    "auc_last_lo": 0.00733320130045741,
+    "auc_last_hi": 0.993645510533383,
+    "auc_last_split_sd": 0.0365773324172424,
+    "auc_last_point_pctile": 56,
+    "r2_full_lo": 3.92446525633041,
+    "r2_full_hi": 6.65368072837746,
+    "auc_full_lo": 63.7911312776385,
+    "auc_full_hi": 67.5071886238648,
+    "r2_full_split_sd": 0.0893434907827492,
+    "r2_full_point_pctile": 81.7,
+    "bootstrap_replicates": 1000,
+    "bootstrap_failed": 0
+  },
+  "37_last_model_variables.age_76_vs_68": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": 1.26474578644359,
+    "se_pp": 1.75085035643527,
+    "lo": -2.16685785448866,
+    "hi": 4.69634942737585,
+    "p": 0.470072638120245,
+    "pct_reference": 34.8810456872065,
+    "pct_level": 36.1457914736501
+  },
+  "37_last_model_variables.women_vs_men": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": 3.0340031182095,
+    "se_pp": 1.10876713901149,
+    "lo": 0.860859458505458,
+    "hi": 5.20714677791354,
+    "p": 0.00621201160006626,
+    "pct_reference": 34.3926185857304,
+    "pct_level": 37.4266217039399
+  },
+  "37_last_model_variables.education_lowest_vs_highest": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -8.70018311067353,
+    "se_pp": 3.07187464291881,
+    "lo": -14.7209467758162,
+    "hi": -2.67941944553082,
+    "p": 0.00462279939565111,
+    "pct_reference": 42.4817437200016,
+    "pct_level": 33.7815606093281
+  },
+  "37_last_model_variables.income_lowest_vs_highest_fifth": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -7.99053084017997,
+    "se_pp": 2.94995979622588,
+    "lo": -13.7723457966238,
+    "hi": -2.20871588373612,
+    "p": 0.00675491298004674,
+    "pct_reference": 40.2037529898655,
+    "pct_level": 32.2132221496855
+  },
+  "37_last_model_variables.chronic_disease_yes_vs_no": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": 5.03748452943939,
+    "se_pp": 1.83654328329743,
+    "lo": 1.43792583812749,
+    "hi": 8.63704322075129,
+    "p": 0.0060896203160481,
+    "pct_reference": 31.903591137339,
+    "pct_level": 36.9410756667784
+  },
+  "37_last_model_variables.activity_limitation_severe_vs_none": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -7.96822312461251,
+    "se_pp": 2.27443235277278,
+    "lo": -12.4260286213199,
+    "hi": -3.51041762790517,
+    "p": 0.000459376674020667,
+    "pct_reference": 39.3087302396273,
+    "pct_level": 31.3405071150148
+  },
+  "37_last_model_variables.activity_limitation_some_vs_none": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -4.62770329491248,
+    "se_pp": 1.65916417079503,
+    "lo": -7.87960531410999,
+    "hi": -1.37580127571496,
+    "p": 0.00528421029343437,
+    "pct_reference": 39.3087302396273,
+    "pct_level": 34.6810269447148
+  },
+  "37_last_model_variables.walking_some_vs_none": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -4.23531199029429,
+    "se_pp": 1.48609718410343,
+    "lo": -7.14800894866341,
+    "hi": -1.32261503192517,
+    "p": 0.00437252401513669,
+    "pct_reference": 38.7040226955724,
+    "pct_level": 34.4687107052781
+  },
+  "37_last_model_variables.walking_major_vs_none": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -4.79733075595609,
+    "se_pp": 1.99210034304871,
+    "lo": -8.70177568192145,
+    "hi": -0.892885829990719,
+    "p": 0.0160323943805865,
+    "pct_reference": 38.7040226955724,
+    "pct_level": 33.9066919396163
+  },
+  "37_last_model_variables.homebound_vs_goes_out": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -0.956610107140204,
+    "se_pp": 3.11722624756633,
+    "lo": -7.06626128403316,
+    "hi": 5.15304106975275,
+    "p": 0.758935758748398,
+    "pct_reference": 36.0850655711386,
+    "pct_level": 35.1284554639984
+  },
+  "37_last_model_variables.ends_meet_very_difficult_vs_easy": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -5.25525902215361,
+    "se_pp": 4.44490006455474,
+    "lo": -13.9671030635607,
+    "hi": 3.45658501925345,
+    "p": 0.23708189577938,
+    "pct_reference": 41.2668958597244,
+    "pct_level": 36.0116368375708
+  },
+  "37_last_model_variables.ends_meet_difficult_vs_easy": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -9.07781082674065,
+    "se_pp": 2.08345286955307,
+    "lo": -13.1613034145513,
+    "hi": -4.99431823893001,
+    "p": 1.31797544489881e-05,
+    "pct_reference": 41.2668958597244,
+    "pct_level": 32.1890850329837
+  },
+  "37_last_model_variables.ends_meet_somewhat_difficult_vs_easy": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -6.11236970968825,
+    "se_pp": 1.73845432557731,
+    "lo": -9.51967757658764,
+    "hi": -2.70506184278886,
+    "p": 0.000438134870126302,
+    "pct_reference": 41.2668958597244,
+    "pct_level": 35.1545261500361
+  },
+  "37_last_model_variables.cannot_heat_home_vs_can": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -0.565501829977794,
+    "se_pp": 1.93487278266878,
+    "lo": -4.3577827986754,
+    "hi": 3.22677913871981,
+    "p": 0.770081552960755,
+    "pct_reference": 36.1700049878088,
+    "pct_level": 35.604503157831
+  },
+  "37_last_model_variables.clothes_cannot_afford_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -2.78892176190378,
+    "se_pp": 3.57537140615692,
+    "lo": -9.79652094932568,
+    "hi": 4.21867742551811,
+    "p": 0.435369133730217,
+    "pct_reference": 36.6951599591799,
+    "pct_level": 33.9062381972761
+  },
+  "37_last_model_variables.clothes_other_reason_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -5.17095110498911,
+    "se_pp": 2.75371492343926,
+    "lo": -10.5681331786205,
+    "hi": 0.226230968642304,
+    "p": 0.060407276840945,
+    "pct_reference": 36.6951599591799,
+    "pct_level": 31.5242088541907
+  },
+  "37_last_model_variables.shoes_cannot_afford_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -4.05431105390899,
+    "se_pp": 3.50592115524688,
+    "lo": -10.9257902508299,
+    "hi": 2.81716814301195,
+    "p": 0.247510138126283,
+    "pct_reference": 36.4388286687553,
+    "pct_level": 32.3845176148463
+  },
+  "37_last_model_variables.shoes_other_reason_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -2.27570884053079,
+    "se_pp": 3.71005597697215,
+    "lo": -9.54728493602377,
+    "hi": 4.99586725496219,
+    "p": 0.539618923377626,
+    "pct_reference": 36.4388286687553,
+    "pct_level": 34.1631198282245
+  },
+  "37_last_model_variables.pocket_money_cannot_afford_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -3.69576745515022,
+    "se_pp": 3.47763903419211,
+    "lo": -10.5118147133974,
+    "hi": 3.12027980309697,
+    "p": 0.287907526318992,
+    "pct_reference": 37.3118881001642,
+    "pct_level": 33.616120645014
+  },
+  "37_last_model_variables.pocket_money_other_reason_vs_yes": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -6.4708752591452,
+    "se_pp": 1.93290031042996,
+    "lo": -10.2592902532942,
+    "hi": -2.6824602649962,
+    "p": 0.000814692149572678,
+    "pct_reference": 37.3118881001642,
+    "pct_level": 30.841012841019
+  },
+  "37_last_model_variables.cannot_afford_protein_meal_vs_can": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -2.55609170606103,
+    "se_pp": 1.78829644404979,
+    "lo": -6.06108833007968,
+    "hi": 0.948904917957613,
+    "p": 0.152905238613942,
+    "pct_reference": 37.1123923531956,
+    "pct_level": 34.5563006471346
+  },
+  "37_last_model_variables.living_alone_vs_with_others": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -0.613191266626278,
+    "se_pp": 1.59131589248922,
+    "lo": -3.73211310393137,
+    "hi": 2.50573057067881,
+    "p": 0.699988508664635,
+    "pct_reference": 36.1819682657123,
+    "pct_level": 35.568776999086
+  },
+  "37_last_model_variables.no_meeting_vs_meeting": {
+    "role": "block model",
+    "source": "Results/37_last_model_variables.csv",
+    "diff_pp": -8.70024303836488,
+    "se_pp": 1.69512858790906,
+    "lo": -12.0226340198309,
+    "hi": -5.37785205689889,
+    "p": 2.85922707658244e-07,
+    "pct_reference": 38.3540140961602,
+    "pct_level": 29.6537710577953
+  },
+  "38_support_fitted.primary_model": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 7417,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.0721642804476916,
+    "max_fitted": 0.772804306796781
+  },
+  "38_support_fitted.fully_adjusted_model": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 7417,
+    "pct_fitted_outside_05_95": 0.0296882502933422,
+    "min_fitted": 0.0455322548613478,
+    "max_fitted": 0.76887558852357
+  },
+  "38_support_fitted.reason_primary": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 7417,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.0615311662228523,
+    "max_fitted": 0.769392753108671
+  },
+  "38_support_fitted.reason_fully_adjusted": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 7417,
+    "pct_fitted_outside_05_95": 0.042446957568625,
+    "min_fitted": 0.0454028680013846,
+    "max_fitted": 0.768706042673422
+  },
+  "38_support_fitted.four_profiles": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 8998,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.0600594079067337,
+    "max_fitted": 0.778068291839763
+  },
+  "38_support_fitted.block_model_last_step": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 8998,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.0530758421379337,
+    "max_fitted": 0.790548816283446
+  },
+  "38_support_fitted.sex_primary": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 7417,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.064274707377652,
+    "max_fitted": 0.770189175198412
+  },
+  "38_support_fitted.couple_households": {
+    "role": "diagnostic",
+    "source": "Results/38_support_fitted.csv",
+    "n": 4036,
+    "pct_fitted_outside_05_95": 0,
+    "min_fitted": 0.0907645984815133,
+    "max_fitted": 0.779808091091109
+  },
+  "39_minimum_detectable_difference.primary_model_difference": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "p": 1.78459573573545e-14,
+    "p_shown": 1.78459573573545e-14,
+    "p_shown_is_holm": false,
+    "mde_pp": 4.7551762841908,
+    "multiplier_to_zero": 15.2953137822715
+  },
+  "39_minimum_detectable_difference.women_primary": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -10.6795706759944,
+    "se_pp": 2.05282539798117,
+    "p": 1.96756073884989e-07,
+    "p_shown": 1.96756073884989e-07,
+    "p_shown_is_holm": false,
+    "mde_pp": 5.74791111434729,
+    "multiplier_to_zero": 7.04542801323513
+  },
+  "39_minimum_detectable_difference.men_primary": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -15.4134504196992,
+    "se_pp": 1.96919006702424,
+    "p": 4.98440560799563e-15,
+    "p_shown": 4.98440560799563e-15,
+    "p_shown_is_holm": false,
+    "mde_pp": 5.51373218766788,
+    "multiplier_to_zero": 15.9488100125149
+  },
+  "39_minimum_detectable_difference.women_minus_men_difference": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": 4.73387974370473,
+    "se_pp": 2.16327793337856,
+    "p": 0.0286484756059054,
+    "p_shown": 0.0286484756059054,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.05717821345996,
+    "multiplier_to_zero": 1.2465612424122
+  },
+  "39_minimum_detectable_difference.reason_financial_minus_yes": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -17.4526372393745,
+    "se_pp": 2.68301281424742,
+    "p": 7.77629729347104e-11,
+    "p_shown": 2.33288918804131e-10,
+    "p_shown_is_holm": true,
+    "mde_pp": 7.51243587989276,
+    "multiplier_to_zero": 11.0148971851065
+  },
+  "39_minimum_detectable_difference.reason_other_minus_yes": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -11.761125036702,
+    "se_pp": 1.88136195943083,
+    "p": 4.06818771670164e-10,
+    "p_shown": 8.13637543340328e-10,
+    "p_shown_is_holm": true,
+    "mde_pp": 5.26781348640632,
+    "multiplier_to_zero": 10.173182494541
+  },
+  "39_minimum_detectable_difference.reason_financial_minus_other": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -5.69151220267252,
+    "se_pp": 2.92066853098762,
+    "p": 0.0513310393820319,
+    "p_shown": 0.0513310393820319,
+    "p_shown_is_holm": true,
+    "mde_pp": 8.17787188676534,
+    "multiplier_to_zero": 0.988540843886187
+  },
+  "39_minimum_detectable_difference.fully_adjusted_difference": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -7.34256699455966,
+    "se_pp": 1.96959679858541,
+    "p": 0.000193040316962101,
+    "p_shown": 0.000193040316962101,
+    "p_shown_is_holm": false,
+    "mde_pp": 5.51487103603915,
+    "multiplier_to_zero": 3.61780366302965
+  },
+  "39_minimum_detectable_difference.women_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -4.65704531210151,
+    "se_pp": 2.31987036753191,
+    "p": 0.0447007815894556,
+    "p_shown": 0.0447007815894556,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.49563702908936,
+    "multiplier_to_zero": 1.04905270989107
+  },
+  "39_minimum_detectable_difference.men_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -10.099844416347,
+    "se_pp": 2.23667835262743,
+    "p": 6.31511134473207e-06,
+    "p_shown": 6.31511134473207e-06,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.2626993873568,
+    "multiplier_to_zero": 5.30794136082119
+  },
+  "39_minimum_detectable_difference.women_minus_men_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": 5.44279910424548,
+    "se_pp": 2.31356086628299,
+    "p": 0.0186445005337813,
+    "p_shown": 0.0186445005337813,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.47797042559237,
+    "multiplier_to_zero": 1.44074316525828
+  },
+  "39_minimum_detectable_difference.reason_financial_minus_yes_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -8.77409678271179,
+    "se_pp": 4.27715069245895,
+    "p": 0.0402291499284042,
+    "p_shown": 0.0804582998568083,
+    "p_shown_is_holm": true,
+    "mde_pp": 11.9760219388851,
+    "multiplier_to_zero": 1.09546764730575
+  },
+  "39_minimum_detectable_difference.reason_other_minus_yes_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -7.16220624365738,
+    "se_pp": 2.05204135515522,
+    "p": 0.000482508248880889,
+    "p_shown": 0.00144752474664267,
+    "p_shown_is_holm": true,
+    "mde_pp": 5.74571579443461,
+    "multiplier_to_zero": 3.17121177780987
+  },
+  "39_minimum_detectable_difference.reason_financial_minus_other_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -1.61189053905441,
+    "se_pp": 4.37923896982882,
+    "p": 0.71281694449885,
+    "p_shown": 0.71281694449885,
+    "p_shown_is_holm": true,
+    "mde_pp": 12.2618691155207,
+    "multiplier_to_zero": 0.0352677392219641
+  },
+  "39_minimum_detectable_difference.four_profiles_living_with_others": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -13.5359104785644,
+    "se_pp": 1.68363280370182,
+    "p": 9.00552671662159e-16,
+    "p_shown": 9.00552671662159e-16,
+    "p_shown_is_holm": false,
+    "mde_pp": 4.71417185036509,
+    "multiplier_to_zero": 16.8261209750693
+  },
+  "39_minimum_detectable_difference.four_profiles_living_alone": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -14.8902118274089,
+    "se_pp": 2.7744238749526,
+    "p": 8.0076427121989e-08,
+    "p_shown": 8.0076427121989e-08,
+    "p_shown_is_holm": false,
+    "mde_pp": 7.76838684986727,
+    "multiplier_to_zero": 7.49825047842916
+  },
+  "39_minimum_detectable_difference.interaction_alone_minus_shared": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -1.35430134884459,
+    "se_pp": 3.18385757872063,
+    "p": 0.670570669000544,
+    "p_shown": 0.670570669000544,
+    "p_shown_is_holm": false,
+    "mde_pp": 8.91480122041775,
+    "multiplier_to_zero": 0.0471006797625643
+  },
+  "39_minimum_detectable_difference.living_arrangement_gets_together": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -0.971168890009844,
+    "se_pp": 1.87464079719687,
+    "p": 0.604419206694607,
+    "p_shown": 0.604419206694607,
+    "p_shown_is_holm": false,
+    "mde_pp": 5.24899423215124,
+    "multiplier_to_zero": 0.069864605882559
+  },
+  "39_minimum_detectable_difference.living_arrangement_does_not": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -2.32547023885443,
+    "se_pp": 2.63500382035005,
+    "p": 0.377490198820385,
+    "p_shown": 0.377490198820385,
+    "p_shown_is_holm": false,
+    "mde_pp": 7.37801069698015,
+    "multiplier_to_zero": 0.202750946915061
+  },
+  "39_minimum_detectable_difference.living_arrangement_average": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -1.64831956443214,
+    "se_pp": 1.64150064133187,
+    "p": 0.315304352448314,
+    "p_shown": 0.315304352448314,
+    "p_shown_is_holm": false,
+    "mde_pp": 4.59620179572925,
+    "multiplier_to_zero": 0.262485024867089
+  },
+  "39_minimum_detectable_difference.shared_no_minus_alone_yes": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -12.5647415885545,
+    "se_pp": 2.15410311947183,
+    "p": 5.44610745317735e-09,
+    "p_shown": 5.44610745317735e-09,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.03148873452114,
+    "multiplier_to_zero": 8.85682290592149
+  },
+  "39_minimum_detectable_difference.block_model_last_step": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -8.70024303836478,
+    "se_pp": 1.69512858790906,
+    "p": 2.85922707658337e-07,
+    "p_shown": 2.85922707658337e-07,
+    "p_shown_is_holm": false,
+    "mde_pp": 4.74636004614537,
+    "multiplier_to_zero": 6.85742854429909
+  },
+  "39_minimum_detectable_difference.couple_households": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -14.5498425387204,
+    "se_pp": 2.3976228690911,
+    "p": 1.29154621320425e-09,
+    "p_shown": 1.29154621320425e-09,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.71334403345508,
+    "multiplier_to_zero": 9.58646872792309
+  },
+  "39_minimum_detectable_difference.couple_households_fully_adjusted": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -9.27767637688435,
+    "se_pp": 2.77257066830256,
+    "p": 0.000819165795892376,
+    "p_shown": 0.000819165795892376,
+    "p_shown_is_holm": false,
+    "mde_pp": 7.76319787124717,
+    "multiplier_to_zero": 2.91485535165484
+  },
+  "39_minimum_detectable_difference.one_older_person_households": {
+    "role": "uncertainty",
+    "source": "Results/39_minimum_detectable_difference.csv",
+    "diff_pp": -14.9436833363685,
+    "se_pp": 2.25777150400868,
+    "p": 3.62185727508238e-11,
+    "p_shown": 3.62185727508238e-11,
+    "p_shown_is_holm": false,
+    "mde_pp": 6.32176021122431,
+    "multiplier_to_zero": 11.4040511184481
+  },
+  "40_linearity_tests.age.nonlinearity": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 8.87035305425064,
+    "df": 6,
+    "p": 0.181001682275051,
+    "p_holm": 0.543005046825153
+  },
+  "40_linearity_tests.age.difference_varies": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 7.53304204166395,
+    "df": 4,
+    "p": 0.110261073722549,
+    "p_holm": 0.441044294890195
+  },
+  "40_linearity_tests.age.difference_varies_nonlinearly": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 7.23771609334431,
+    "df": 3,
+    "p": 0.0646947928974722,
+    "p_holm": null
+  },
+  "40_linearity_tests.income.nonlinearity": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 4.07810855279395,
+    "df": 6,
+    "p": 0.666106903536927,
+    "p_holm": 1
+  },
+  "40_linearity_tests.income.difference_varies": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 0.380640881368035,
+    "df": 4,
+    "p": 0.984030986654033,
+    "p_holm": 1
+  },
+  "40_linearity_tests.income.difference_varies_nonlinearly": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_tests.csv",
+    "chisq": 0.228235937426792,
+    "df": 3,
+    "p": 0.972907260512729,
+    "p_holm": null
+  },
+  "40_linearity_comparison.primary_model_age_spline_income_fifths.no_minus_yes": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_comparison.csv",
+    "diff_pp": -13.0177485028092,
+    "se_pp": 1.69827724435386,
+    "lo": -16.3463107375067,
+    "hi": -9.68918626811174,
+    "p": 1.78459573573545e-14,
+    "p_holm": null,
+    "shift_from_primary_pp": 0
+  },
+  "40_linearity_comparison.age_and_income_straight_lines.no_minus_yes": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_comparison.csv",
+    "diff_pp": -12.8897121744288,
+    "se_pp": 1.69693566690198,
+    "lo": -16.2156449656382,
+    "hi": -9.56377938321949,
+    "p": 3.05718189149517e-14,
+    "p_holm": null,
+    "shift_from_primary_pp": 0.128036328380398
+  },
+  "40_linearity_comparison.age_and_income_splines.no_minus_yes": {
+    "role": "diagnostic",
+    "source": "Results/40_linearity_comparison.csv",
+    "diff_pp": -12.8755292443766,
+    "se_pp": 1.70218980492083,
+    "lo": -16.2117599568727,
+    "hi": -9.53929853188055,
+    "p": 3.9056742373526e-14,
+    "p_holm": null,
+    "shift_from_primary_pp": 0.142219258432579
+  },
+  "41_curve_difference_range.age": {
+    "role": "curves",
+    "source": "Results/41_curve_difference_range.csv",
+    "min_diff": -18.1262378155709,
+    "at_min": 72.5,
+    "max_diff": -7.24690345575894,
+    "at_max": 82.5,
+    "range_from": 65,
+    "range_to": 91
+  },
+  "41_curve_difference_range.income": {
+    "role": "curves",
+    "source": "Results/41_curve_difference_range.csv",
+    "min_diff": -15.0978277867909,
+    "at_min": 0.287523055620834,
+    "max_diff": -11.7996632685564,
+    "at_max": 0.823894427681912,
+    "range_from": 0.287523055620834,
+    "range_to": 3.99640874933679
+  },
+  "43_frequency_distribution.fruit.shared_yes.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 344,
+    "pct": 6.4510444340107,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_yes.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 1506,
+    "pct": 28.1164583140357,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_yes.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 1073,
+    "pct": 20.7223037196721,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_yes.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 2309,
+    "pct": 44.7101935322816,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_no.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 332,
+    "pct": 13.407331386567,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_no.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 725,
+    "pct": 32.8482367872881,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_no.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 480,
+    "pct": 23.7632290337584,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.shared_no.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 648,
+    "pct": 29.9812027923866,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_yes.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 73,
+    "pct": 5.95265772520758,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_yes.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 315,
+    "pct": 26.2073892498036,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_yes.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 231,
+    "pct": 20.0409874578404,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_yes.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 512,
+    "pct": 47.7989655671485,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_no.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 81,
+    "pct": 14.7688459033879,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_no.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 160,
+    "pct": 37.4392871110143,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_no.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 82,
+    "pct": 19.6198833879276,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.fruit.alone_no.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 127,
+    "pct": 28.1719835976702,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_yes.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 234,
+    "pct": 3.88135770859829,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_yes.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 1197,
+    "pct": 22.0257253505515,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_yes.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 1228,
+    "pct": 23.9791092970958,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_yes.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 2573,
+    "pct": 50.1138076437545,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_no.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 232,
+    "pct": 8.58085024290584,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_no.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 661,
+    "pct": 29.9650034100707,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_no.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 528,
+    "pct": 25.5782696282932,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.shared_no.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 764,
+    "pct": 35.8758767187303,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_yes.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 50,
+    "pct": 3.82250376994328,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_yes.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 283,
+    "pct": 23.7140749936826,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_yes.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 258,
+    "pct": 22.7184490618187,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_yes.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 540,
+    "pct": 49.7449721745554,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_no.less_than_weekly_or_never": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 73,
+    "pct": 14.4204792531297,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_no.1_3_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 148,
+    "pct": 33.5443738522636,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_no.4_6_per_week": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 89,
+    "pct": 20.1084940601161,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "43_frequency_distribution.vegetables.alone_no.once_daily_or_more": {
+    "role": "descriptive",
+    "source": "Results/43_frequency_distribution.csv",
+    "n": 140,
+    "pct": 31.9266528344906,
+    "rarest_two_merged": true,
+    "daily_two_merged": true
+  },
+  "01_living_with_others_among_no_monthly_meeting.2023": {
+    "role": "context",
+    "source": "Results/01_living_with_others_among_no_monthly_meeting.csv",
+    "all_65": 8242,
+    "n": 2798,
+    "households": 2223,
+    "events": 2277,
+    "pct": 77.6767706526821,
+    "se": 1.03490195575849,
+    "lo": 75.6484000918654,
+    "hi": 79.7051412134988
+  },
+  "01_living_with_others_among_no_monthly_meeting.2024": {
+    "role": "context",
+    "source": "Results/01_living_with_others_among_no_monthly_meeting.csv",
+    "all_65": 8809,
+    "n": 2497,
+    "households": 1965,
+    "events": 2041,
+    "pct": 77.7160191812153,
+    "se": 1.11241662523481,
+    "lo": 75.5357226599515,
+    "hi": 79.8963157024791
+  },
+  "01_living_with_others_among_no_monthly_meeting.2025": {
+    "role": "context",
+    "source": "Results/01_living_with_others_among_no_monthly_meeting.csv",
+    "all_65": 8998,
+    "n": 2635,
+    "households": 2086,
+    "events": 2185,
+    "pct": 78.7747510664633,
+    "se": 1.05109264790687,
+    "lo": 76.7146473321509,
+    "hi": 80.8348548007756
+  },
+  "24_fully_adjusted_standardized.fully_adjusted_model.meet.yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_standardized.csv",
+    "pct": 37.7773817109712,
+    "se": 0.976826096556024,
+    "lo": 35.8628377425626,
+    "hi": 39.6919256793799
+  },
+  "24_fully_adjusted_standardized.fully_adjusted_model.meet.no": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_standardized.csv",
+    "pct": 30.4348147164116,
+    "se": 1.62763373678698,
+    "lo": 27.2447112122867,
+    "hi": 33.6249182205364
+  },
+  "24_fully_adjusted_standardized.fully_adjusted_model.reason.yes": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_standardized.csv",
+    "pct": 37.8236377828462,
+    "se": 0.985366806348816,
+    "lo": 35.8923543308413,
+    "hi": 39.7549212348511
+  },
+  "24_fully_adjusted_standardized.fully_adjusted_model.reason.no_financial": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_standardized.csv",
+    "pct": 29.0495410001344,
+    "se": 4.02037588902217,
+    "lo": 21.1697490533378,
+    "hi": 36.929332946931
+  },
+  "24_fully_adjusted_standardized.fully_adjusted_model.reason.no_other": {
+    "role": "fully adjusted model",
+    "source": "Results/24_fully_adjusted_standardized.csv",
+    "pct": 30.6614315391888,
+    "se": 1.76839320600638,
+    "lo": 27.195444544911,
+    "hi": 34.1274185334666
+  },
+  "38_support_cells.reason models.reason x FY060": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "<20",
+    "cells_below_20": 1,
+    "cell_of_min": "no_financial / 1"
+  },
+  "38_support_cells.reason models.reason x FY020": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "39",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / 3"
+  },
+  "38_support_cells.reason models.reason x FY030": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "20",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / 3"
+  },
+  "38_support_cells.reason models.reason x FY070": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "68",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / 3"
+  },
+  "38_support_cells.reason models.reason x FY080": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "<20",
+    "cells_below_20": 1,
+    "cell_of_min": "yes / 2"
+  },
+  "38_support_cells.reason models.reason x HE090": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "54",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / 1"
+  },
+  "38_support_cells.reason models.reason x strain": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "38",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / 4"
+  },
+  "38_support_cells.reason models.reason x walk": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "160",
+    "cells_below_20": 0,
+    "cell_of_min": "no_financial / major"
+  },
+  "38_support_cells.block model.homebound x meet": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "199",
+    "cells_below_20": 0,
+    "cell_of_min": "does_not / yes"
+  },
+  "38_support_cells.block model.living x mar": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "62",
+    "cells_below_20": 0,
+    "cell_of_min": "alone / married"
+  },
+  "38_support_cells.block model.living x meet": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "450",
+    "cells_below_20": 0,
+    "cell_of_min": "alone / no"
+  },
+  "38_support_cells.block model.meet x HE090": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "934",
+    "cells_below_20": 0,
+    "cell_of_min": "no / 1"
+  },
+  "38_support_cells.primary model.meet x size": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "434",
+    "cells_below_20": 0,
+    "cell_of_min": "no / 3"
+  },
+  "38_support_cells.primary model.meet x mar": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "43",
+    "cells_below_20": 0,
+    "cell_of_min": "no / other"
+  },
+  "38_support_cells.primary model.meet x HB030": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "54",
+    "cells_below_20": 0,
+    "cell_of_min": "no / TR4"
+  },
+  "38_support_cells.primary model.meet x edu": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "80",
+    "cells_below_20": 0,
+    "cell_of_min": "no / 5"
+  },
+  "38_support_cells.sex model.sexmeet x edu": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "21",
+    "cells_below_20": 0,
+    "cell_of_min": "women_no / 5"
+  },
+  "38_support_cells.couple households.meet x edu": {
+    "role": "diagnostic",
+    "source": "Results/38_support_cells.csv",
+    "min_cell": "44",
+    "cells_below_20": 0,
+    "cell_of_min": "no / 5"
+  },
+  "44_table1_values.People.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 5232,
+    "pct": 54.9498952381549,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.People.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2185,
+    "pct": 22.7130892222421,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.People.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1131,
+    "pct": 16.2171488784571,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.People.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 450,
+    "pct": 6.11986666114593,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Age, years.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 5232,
+    "pct": null,
+    "mean": 72.110257252435,
+    "sd": 6.04794585876863
+  },
+  "44_table1_values.Age, years.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2185,
+    "pct": null,
+    "mean": 74.0054450821189,
+    "sd": 7.00152261141715
+  },
+  "44_table1_values.Age, years.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1131,
+    "pct": null,
+    "mean": 75.1011126296195,
+    "sd": 6.84991103830748
+  },
+  "44_table1_values.Age, years.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 450,
+    "pct": null,
+    "mean": 76.3146112280769,
+    "sd": 7.23778583446165
+  },
+  "44_table1_values.Women.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2558,
+    "pct": 48.5561078983233,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Women.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1188,
+    "pct": 54.1334934759969,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Women.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 866,
+    "pct": 72.4558131432821,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Women.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 359,
+    "pct": 75.8697561250936,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Married.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 4264,
+    "pct": 80.5955865864541,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Married.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1592,
+    "pct": 71.5963896480849,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Married.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 41,
+    "pct": 4.39321254524223,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Married.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 21,
+    "pct": 4.3291917985214,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Widowed.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 872,
+    "pct": 17.4377837343731,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Widowed.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 550,
+    "pct": 26.198237081674,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Widowed.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 966,
+    "pct": 82.7198686008689,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Widowed.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 383,
+    "pct": 83.3983475746111,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Never married or divorced.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 96,
+    "pct": 1.96662967917281,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Never married or divorced.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 43,
+    "pct": 2.20537327024108,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Never married or divorced.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 124,
+    "pct": 12.8869188538889,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Marital status: Never married or divorced.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 46,
+    "pct": 12.2724606268675,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 2.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 3370,
+    "pct": 57.4581225875281,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 2.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1256,
+    "pct": 49.1931884554187,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 3.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 965,
+    "pct": 19.2638940062451,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 3.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 434,
+    "pct": 20.8975621447434,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 4 or more.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 897,
+    "pct": 23.2779834062268,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household size, people: 4 or more.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 495,
+    "pct": 29.9092493998379,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: No diploma.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1586,
+    "pct": 28.0832130327823,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: No diploma.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1049,
+    "pct": 44.335987618629,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: No diploma.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 452,
+    "pct": 35.0551788309284,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: No diploma.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 256,
+    "pct": 52.4042169971981,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Primary or 8-year basic.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2402,
+    "pct": 46.6567860267099,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Primary or 8-year basic.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 845,
+    "pct": 39.9866444294434,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Primary or 8-year basic.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 463,
+    "pct": 41.4557791039365,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Primary or 8-year basic.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 154,
+    "pct": 35.3186511179769,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Lower secondary or higher.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1244,
+    "pct": 25.2600009405077,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Lower secondary or higher.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 291,
+    "pct": 15.6773679519276,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Lower secondary or higher.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 216,
+    "pct": 23.4890420651351,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Education: Lower secondary or higher.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 40,
+    "pct": 12.2771318848249,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 1 (lowest).shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 892,
+    "pct": 14.4904198379463,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 1 (lowest).shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 691,
+    "pct": 26.7479920504484,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 1 (lowest).alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 131,
+    "pct": 8.881735274858,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 1 (lowest).alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 119,
+    "pct": 22.6376086944574,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 2.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1439,
+    "pct": 25.9093671312694,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 2.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 686,
+    "pct": 29.7761700499056,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 2.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 288,
+    "pct": 23.8459683704286,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 2.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 140,
+    "pct": 29.501721136588,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 3.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1165,
+    "pct": 22.3672000774282,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 3.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 392,
+    "pct": 19.373367548919,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 3.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 321,
+    "pct": 27.1797941010721,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 3.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 105,
+    "pct": 25.2745810405763,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 4.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 977,
+    "pct": 20.2180032420067,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 4.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 261,
+    "pct": 14.5690204532244,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 4.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 226,
+    "pct": 21.9941650372749,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 4.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 60,
+    "pct": 15.0556810791146,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 5 (highest).shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 759,
+    "pct": 17.0150097113494,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 5 (highest).shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 155,
+    "pct": 9.5334498975027,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 5 (highest).alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 165,
+    "pct": 18.0983372163664,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Equivalized income fifth, national: 5 (highest).alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 26,
+    "pct": 7.53040804926376,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Chronic illness.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 4262,
+    "pct": 80.8312365082407,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Chronic illness.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1918,
+    "pct": 87.508983449234,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Chronic illness.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 977,
+    "pct": 84.5294656232262,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Chronic illness.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 405,
+    "pct": 89.3573114620093,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Limited in usual activities.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 3073,
+    "pct": 56.3276389762088,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Limited in usual activities.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1567,
+    "pct": 69.3034462363439,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Limited in usual activities.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 720,
+    "pct": 60.7415918211329,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Limited in usual activities.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 331,
+    "pct": 71.70012508535,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Some difficulty.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2137,
+    "pct": 39.4921491780019,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Some difficulty.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 916,
+    "pct": 40.9603817271564,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Some difficulty.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 527,
+    "pct": 45.5075944151124,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Some difficulty.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 213,
+    "pct": 46.4933816995069,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Great difficulty or cannot.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 849,
+    "pct": 15.5509860950283,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Great difficulty or cannot.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 655,
+    "pct": 30.5031949391492,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Great difficulty or cannot.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 228,
+    "pct": 18.6780182029482,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Difficulty walking or climbing steps: Great difficulty or cannot.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 139,
+    "pct": 31.5057130700685,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Does not leave home.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 156,
+    "pct": 2.76602077299867,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Does not leave home.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 221,
+    "pct": 9.9300265770375,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Does not leave home.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 43,
+    "pct": 3.27195824779417,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Does not leave home.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 42,
+    "pct": 8.46153599854983,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household makes ends meet with difficulty or great difficulty.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1270,
+    "pct": 24.0389790164812,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household makes ends meet with difficulty or great difficulty.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 989,
+    "pct": 43.6420139397688,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household makes ends meet with difficulty or great difficulty.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 272,
+    "pct": 22.9617424118191,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household makes ends meet with difficulty or great difficulty.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 216,
+    "pct": 48.7458722563313,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household cannot afford a meal with meat, chicken or fish every second day.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1909,
+    "pct": 34.4168359531692,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household cannot afford a meal with meat, chicken or fish every second day.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 1354,
+    "pct": 58.3082412457553,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household cannot afford a meal with meat, chicken or fish every second day.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 586,
+    "pct": 49.4106360730061,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Household cannot afford a meal with meat, chicken or fish every second day.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 347,
+    "pct": 77.1058779015964,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats fruit every day.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2309,
+    "pct": 44.7101935322816,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats fruit every day.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 648,
+    "pct": 29.9812027923866,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats fruit every day.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 512,
+    "pct": 47.7989655671485,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats fruit every day.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 127,
+    "pct": 28.1719835976702,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats vegetables or salad every day.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2573,
+    "pct": 50.1138076437545,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats vegetables or salad every day.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 764,
+    "pct": 35.8758767187303,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats vegetables or salad every day.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 540,
+    "pct": 49.7449721745554,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats vegetables or salad every day.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 140,
+    "pct": 31.9266528344906,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats both fruit and vegetables every day.shared_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 2081,
+    "pct": 40.3163693357002,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats both fruit and vegetables every day.shared_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 540,
+    "pct": 24.9267984863778,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats both fruit and vegetables every day.alone_yes": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 453,
+    "pct": 41.9586191677381,
+    "mean": null,
+    "sd": null
+  },
+  "44_table1_values.Eats both fruit and vegetables every day.alone_no": {
+    "role": "descriptive",
+    "source": "Results/44_table1_values.csv",
+    "n": 104,
+    "pct": 23.2610083200364,
+    "mean": null,
+    "sd": null
+  },
+  "18_main_bootstrap": {
+    "role": "independent check",
+    "source": "Results/18_main_bootstrap.csv",
+    "estimate_pp": -13.0177485040964,
+    "se_boot": 1.67168595984888,
+    "lo": -16.2545009641363,
+    "hi": -9.64859375682748,
+    "seed": 20261213,
+    "B": 2000,
+    "failed": 0,
+    "households": 5101,
+    "adults": 7417
+  }
+}

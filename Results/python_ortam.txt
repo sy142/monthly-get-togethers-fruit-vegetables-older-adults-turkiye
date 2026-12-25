@@ -1,0 +1,4 @@
+Python 3.13.7 (CPython, win32)
+Platform Windows-11-10.0.26300-SP0
+yetiskin_2025.parquet MD5 db2c8e31d02092b11ac51295a2182f27, satir 57899, sutun 308
+Paketler {"numpy": "2.5.4", "pandas": "3.0.6", "pyarrow": "26.0.0", "patsy": "1.0.3", "scipy": "1.18.1", "threadpoolctl": "3.8.0", "matplotlib": "3.11.2", "fonttools": "4.67.0"}

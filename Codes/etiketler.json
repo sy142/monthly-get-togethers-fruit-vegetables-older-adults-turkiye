@@ -1,0 +1,144 @@
+{
+  "meet": {
+    "yes": "Gets together monthly",
+    "no": "Does not get together monthly",
+    "yes_short": "Gets together",
+    "no_short": "Does not"
+  },
+  "living": {
+    "shared": "Living with others",
+    "alone": "Living alone"
+  },
+  "profile": {
+    "shared_yes": "Living with others, gets together monthly",
+    "shared_no": "Living with others, does not get together monthly",
+    "alone_yes": "Living alone, gets together monthly",
+    "alone_no": "Living alone, does not get together monthly"
+  },
+  "reason": {
+    "yes": "Gets together monthly",
+    "financial": "Cannot afford to",
+    "other": "Other reasons"
+  },
+  "sex": {
+    "women": "Women",
+    "men": "Men"
+  },
+  "food": {
+    "fruit": "Fruit",
+    "veg": "Vegetables or salad",
+    "vegetables": "Vegetables or salad"
+  },
+  "frequency": {
+    "f6": "Never",
+    "f15": "Less than once a week",
+    "f14": "1–3 times a week",
+    "f13": "4–6 times a week",
+    "f12": "Once a day",
+    "f11": "Twice a day or more"
+  },
+  "frequency_merged": "Less than once a week or never",
+  "frequency_daily": "Every day",
+  "frequency_not_daily": "Less than every day",
+  "outcome": "Eating both fruit and vegetables every day",
+  "outcome_short": "Both every day",
+  "strict": "Eating both fruit and vegetables at most three times a week",
+  "blocks": {
+    "person": "Personal characteristics",
+    "health": "Health and mobility",
+    "hardship": "Material hardship",
+    "meal": "Food affordability",
+    "living": "Living arrangement",
+    "meet": "Monthly get-together"
+  },
+  "steps": {
+    "unadjusted": "Unadjusted",
+    "person": "+ Personal characteristics",
+    "plus_health": "+ Health and mobility",
+    "plus_hardship": "+ Material hardship",
+    "plus_meal": "+ Food affordability",
+    "plus_living": "+ Living arrangement"
+  },
+  "position": {
+    "first": "Entered first",
+    "last": "Entered last"
+  },
+  "axis": {
+    "age": "Age, years",
+    "income": "Equivalized income, multiple of the national median",
+    "pct_both": "Eating both every day, %",
+    "diff": "Difference, percentage points",
+    "share_pct": "Share of people, %",
+    "d2": "Deviance explained, %",
+    "auc": "Change in AUC × 100",
+    "binned_residual": "Mean residual, percentage points",
+    "fitted": "Mean fitted probability, %",
+    "pct_lacking": "Answering no, %",
+    "with_barrier": "Share with the characteristic, %",
+    "pct_of_profile": "Share of the group, %"
+  },
+  "annot": {
+    "poverty_line": "Poverty line (0.6)",
+    "primary_estimate": "Primary model, {}",
+    "zero": "No difference",
+    "difference_no_minus_yes": "Does not minus gets together",
+    "points": "{} pp",
+    "all_blocks": "All blocks, {}",
+    "not_shown": "Not shown",
+    "not_shown_both": "Not shown for either reason"
+  },
+  "items": {
+    "FY020": "Replacing worn-out clothes",
+    "FY030": "Two pairs of shoes",
+    "FY050": "Monthly get-together for a meal or drink",
+    "FY060": "Regular paid leisure activity",
+    "FY070": "Small sum to spend on oneself",
+    "FY080": "Internet at home"
+  },
+  "barriers": {
+    "walk_any": "Difficulty walking or climbing steps",
+    "walk_major": "Great difficulty or cannot walk",
+    "homebound": "Does not leave home",
+    "limited": "Limited in usual activities",
+    "strain": "Household makes ends meet with difficulty or great difficulty",
+    "meal": "Household cannot afford a meal with meat, chicken or fish every second day"
+  },
+  "population": {
+    "all": "All older adults",
+    "below": "Not eating both every day"
+  },
+  "panel": {
+    "all": "All",
+    "below": "Not eating both every day"
+  },
+  "notes": {
+    "weights": "Percentages are weighted (person weight FB030); n is unweighted.",
+    "ci": "95% CI, 95% confidence interval accounting for clustering within households.",
+    "small": "† 20–49 people, events or non-events in the cell; cells with fewer than 20 are not shown."
+  },
+  "frequency4": {
+    "less_than_weekly_or_never": "Less than once a week or never",
+    "1_3_per_week": "1–3 times a week",
+    "4_6_per_week": "4–6 times a week",
+    "once_daily_or_more": "Once a day or more"
+  },
+  "reason_key": {
+    "yes": "Gets together monthly",
+    "financial": "Does not, cannot afford to",
+    "other": "Does not, for other reasons"
+  },
+  "barriers_fig": {
+    "walk_any": "Difficulty walking\nor climbing steps",
+    "walk_major": "Great difficulty\nor cannot walk",
+    "homebound": "Does not leave home",
+    "limited": "Limited in usual\nactivities",
+    "strain": "Household makes ends meet\nwith difficulty or great difficulty",
+    "meal": "Household cannot afford a meal with\nmeat, chicken or fish every second day"
+  },
+  "frequency4_fig": {
+    "less_than_weekly_or_never": "Less than once\na week or never",
+    "1_3_per_week": "1–3 times\na week",
+    "4_6_per_week": "4–6 times\na week",
+    "once_daily_or_more": "Once a day\nor more"
+  }
+}

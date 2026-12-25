@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite this repository."
+title: "Monthly Get-Togethers and Daily Fruit and Vegetable Consumption Among Older Adults in Türkiye, 2025: Analysis Code and Aggregated Outputs"
+type: software
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Salim"
+    affiliation: "Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0003-2405-5084"
+  - family-names: "Günal"
+    given-names: "Ahmet Murat"
+    affiliation: "Haliç University, Istanbul, Türkiye"
+    orcid: "https://orcid.org/0000-0001-9109-1080"
+version: "1.0.0"
+date-released: "2026-12-26"
+repository-code: "https://github.com/sy142/monthly-get-togethers-fruit-vegetables-older-adults-turkiye"
+license: MIT
+keywords:
+  - EU-SILC
+  - ILCS
+  - older adults
+  - living arrangements
+  - living alone
+  - social participation
+  - get-togethers
+  - fruit and vegetable consumption
+  - g-computation
+  - natural cubic splines
+  - Türkiye

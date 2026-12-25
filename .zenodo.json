@@ -1,0 +1,35 @@
+{
+  "title": "Monthly Get-Togethers and Daily Fruit and Vegetable Consumption Among Older Adults in Türkiye, 2025: Analysis Code and Aggregated Outputs",
+  "upload_type": "software",
+  "description": "<p>Analysis code (R and Python) and aggregated outputs (tables, figures, machine-readable results) for a cross-sectional study of monthly get-togethers for a meal or a drink and eating both fruit and vegetables every day among people aged 65 years or older in Türkiye, living with others or alone, based on the 2025 Income and Living Conditions Survey of the Turkish Statistical Institute (TurkStat). The microdata are not included: they are released by TurkStat under a microdata user agreement and cannot be redistributed (Statistical Law No. 5429).</p>",
+  "creators": [
+    {
+      "name": "Yılmaz, Salim",
+      "affiliation": "Acibadem Mehmet Ali Aydinlar University, Istanbul, Türkiye",
+      "orcid": "0000-0003-2405-5084"
+    },
+    {
+      "name": "Günal, Ahmet Murat",
+      "affiliation": "Haliç University, Istanbul, Türkiye",
+      "orcid": "0000-0001-9109-1080"
+    }
+  ],
+  "keywords": [
+    "EU-SILC",
+    "ILCS",
+    "older adults",
+    "living arrangements",
+    "living alone",
+    "social participation",
+    "get-togethers",
+    "fruit and vegetable consumption",
+    "g-computation",
+    "natural cubic splines",
+    "Türkiye"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "notes": "The TurkStat microdata are not part of this archive."
+}

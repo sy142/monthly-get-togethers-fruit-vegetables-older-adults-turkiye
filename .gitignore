@@ -1,0 +1,9 @@
+R_Data ve Python Data/
+Results/denetim/
+Results/log/
+veri_klasoru.txt
+*.rds
+*.parquet
+__pycache__/
+.Rhistory
+.RData

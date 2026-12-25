@@ -1,0 +1,64 @@
+R ve paket atıfları (citation())
+
+== base R version 4.6.1 (2026-06-24 ucrt) — R language and environment
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+== stats 4.6.1 — Weighted logistic models (glm, quasibinomial), Wald tests
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+== splines 4.6.1 — Natural cubic splines for age and income
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+== parallel 4.6.1 — Household bootstrap of block shares
+R Core Team (2026). _R: A Language and Environment for Statistical
+Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+
+== officer 0.7.6 — Word tables
+Gohel D, Moog S, Heckmann M (2026). _officer: Manipulation of Microsoft
+Word and PowerPoint Documents_. doi:10.32614/CRAN.package.officer
+<https://doi.org/10.32614/CRAN.package.officer>. R package version
+0.7.6, <https://CRAN.R-project.org/package=officer>.
+
+== flextable 0.10.0 — Word tables
+Gohel D, Skintzos P (2026). _flextable: Functions for Tabular
+Reporting_. doi:10.32614/CRAN.package.flextable
+<https://doi.org/10.32614/CRAN.package.flextable>. R package version
+0.10.0, <https://CRAN.R-project.org/package=flextable>.
+
+== writexl 1.5.4 — Spreadsheet of tables
+Ooms J (2025). _writexl: Export Data Frames to Excel 'xlsx' Format_.
+doi:10.32614/CRAN.package.writexl
+<https://doi.org/10.32614/CRAN.package.writexl>. R package version
+1.5.4, <https://CRAN.R-project.org/package=writexl>.
+
+== readxl 1.5.0 — Reading the spreadsheet back for checking
+Wickham H, Bryan J (2026). _readxl: Read Excel Files_.
+doi:10.32614/CRAN.package.readxl
+<https://doi.org/10.32614/CRAN.package.readxl>. R package version
+1.5.0, <https://CRAN.R-project.org/package=readxl>.
+
+== jsonlite 2.0.0 — Labels and number file
+Ooms J (2014). "The jsonlite Package: A Practical and Consistent
+Mapping Between JSON Data and R Objects." _arXiv:1403.2805 [stat.CO]_.
+<https://arxiv.org/abs/1403.2805>.
+
+Python paketleri (sürümler python_ortam.txt dosyasında)
+numpy 2.5.4
+pandas 3.0.6
+pyarrow 26.0.0
+patsy 1.0.3
+scipy 1.18.1
+threadpoolctl 3.8.0
+matplotlib 3.11.2
+fonttools 4.67.0

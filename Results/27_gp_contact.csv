@@ -1,0 +1,9 @@
+"criterion","quantity","bound","n","hane","olay","pct","se","lo","hi","missing_gp_item"
+"below","gp_visit_among_living_with_others_below","missing_as_no",4796,3424,4408,90.4657757546842,0.588375120346773,89.3125817094051,91.6189697999633,107
+"below","gp_visit_among_living_with_others_below","missing_as_yes",4796,3424,4515,93.0082038998536,0.51159015501105,92.0055056211867,94.0109021785206,107
+"below","living_with_others_below_per_100_gp_visitors","missing_as_no",8252,6210,4408,49.7606573254766,0.756014746426492,48.2788956506995,51.2424190002537,
+"below","meeting_monthly_among_living_with_others_below_gp_visitors","missing_as_no",4408,3183,2896,66.2626757940475,1.01381298355719,64.2756388592163,68.2497127288787,
+"strict","gp_visit_among_living_with_others_below","missing_as_no",2059,1516,1902,90.3750558414133,0.927794534810271,88.5566119681321,92.1934997146945,52
+"strict","gp_visit_among_living_with_others_below","missing_as_yes",2059,1516,1954,93.5412972307043,0.772172009286702,92.0278679026324,95.0547265587762,52
+"strict","living_with_others_below_per_100_gp_visitors","missing_as_no",8252,6210,1902,20.1116306862073,0.606377773392754,18.9231520893319,21.3001092830827,
+"strict","meeting_monthly_among_living_with_others_below_gp_visitors","missing_as_no",1902,1406,1157,61.9060954888477,1.58876626780301,58.7921708241017,65.0200201535937,
