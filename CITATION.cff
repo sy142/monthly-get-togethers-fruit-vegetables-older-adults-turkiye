@@ -13,6 +13,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-9109-1080"
 version: "1.0.0"
 date-released: "2026-12-26"
+doi: "10.5281/zenodo.25643898"
 repository-code: "https://github.com/sy142/monthly-get-togethers-fruit-vegetables-older-adults-turkiye"
 license: MIT
 keywords:

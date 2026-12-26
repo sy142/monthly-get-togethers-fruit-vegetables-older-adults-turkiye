@@ -1,5 +1,7 @@
 # Monthly get-togethers and daily fruit and vegetable consumption among older adults in Türkiye, 2025
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643898.svg)](https://doi.org/10.5281/zenodo.25643898)
+
 Analysis code and aggregated outputs for a cross-sectional study of the 2025 Income and Living Conditions Survey (ILCS; the Turkish implementation of EU-SILC) of the Turkish Statistical Institute (TurkStat).
 
 The study compares people aged 65 years or older who do and do not get together with friends, family or relatives for a meal or a drink at least once a month (survey item FY050). It examines how often they eat both fruit and vegetables every day, among those living with others and those living alone (8998 older adults in 6682 households; 7417 living with others and 1581 living alone).
@@ -56,4 +58,4 @@ Code is released under the MIT License (see `LICENSE`). Text, tables, figures an
 
 ## How to cite
 
-See `CITATION.cff`.
+See `CITATION.cff`. The Zenodo DOI for all versions is https://doi.org/10.5281/zenodo.25643898.
